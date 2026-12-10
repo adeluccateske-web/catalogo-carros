@@ -14,6 +14,7 @@ const cars = [
     consumption: "10,4 km/l (G) cidade",
     trunk: "476 litros",
     price: "R$ 192.990",
+    image2d: "assets/compass.jpg",
     description: "Um dos SUVs médios mais vendidos do Brasil, combinando bom acabamento interno, pacote completo de assistência à condução e motor turbo eficiente."
   },
   {
@@ -48,6 +49,7 @@ const cars = [
     consumption: "330 km (Inmetro)",
     trunk: "345 litros",
     price: "R$ 179.800",
+    image2d: "assets/byd-dolphin.webp",
     description: "Hatchback 100% elétrico que popularizou os veículos a bateria no Brasil, com central multimídia giratória, teto panorâmico e recarga rápida."
   },
   {
@@ -65,6 +67,7 @@ const cars = [
     consumption: "7,8 km/l (G) cidade",
     trunk: "135 litros",
     price: "R$ 868.000",
+    image2d: "assets/porsche-911.webp",
     description: "Ícone dos esportivos mundiais, entrega dirigibilidade precisa, motor traseiro biturbo e desempenho de pista com conforto para uso diário."
   },
   {
@@ -231,7 +234,35 @@ function build3DCar(category, hexColor) {
     group.add(rim);
   });
 
-  return { group, bodyMat };
+  // Interior (painel, volante, tela multimídia e bancos)
+  const dashMat = new THREE.MeshStandardMaterial({ color: 0x1f2937, roughness: 0.7 });
+  const dash = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.28, bodyW - 0.24), dashMat);
+  dash.position.set(0.55, clearance + bodyH + 0.08, 0);
+  group.add(dash);
+
+  const screen = new THREE.Mesh(
+    new THREE.BoxGeometry(0.04, 0.18, 0.28),
+    new THREE.MeshBasicMaterial({ color: 0x38bdf8 })
+  );
+  screen.position.set(0.32, clearance + bodyH + 0.16, 0);
+  group.add(screen);
+
+  const wheel = new THREE.Mesh(
+    new THREE.TorusGeometry(0.14, 0.025, 10, 24),
+    new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.5 })
+  );
+  wheel.rotation.y = Math.PI / 2;
+  wheel.position.set(0.28, clearance + bodyH + 0.16, -0.36);
+  group.add(wheel);
+
+  const seatMat = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.8 });
+  [-0.36, 0.36].forEach((zPos) => {
+    const seat = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.45, 0.42), seatMat);
+    seat.position.set(-0.35, clearance + bodyH + 0.12, zPos);
+    group.add(seat);
+  });
+
+  return { group, bodyMat, cabin, clearance, bodyH };
 }
 
 function renderCardThumbnail(car) {
@@ -286,7 +317,7 @@ function renderCars() {
       (car) => `
       <article class="car-card" data-id="${car.id}" tabindex="0" role="button" aria-label="Ver detalhes de ${car.brand} ${car.model}">
         <div class="car-image-wrap">
-          <img src="${thumbnails[car.id]}" alt="Modelo 3D ${car.brand} ${car.model}" />
+          <img src="${car.image2d || thumbnails[car.id]}" alt="${car.brand} ${car.model}" />
           <span class="category-badge badge-${car.category}">${car.category}</span>
         </div>
         <div class="car-body">
@@ -338,11 +369,29 @@ function startInteractive3D(container, car) {
   keyLight.position.set(5, 8, 5);
   scene.add(keyLight);
 
-  const { group, bodyMat } = build3DCar(car.category, car.color);
+  const { group, bodyMat, cabin, clearance, bodyH } = build3DCar(car.category, car.color);
   scene.add(group);
 
+  let isInterior = false;
   let isDragging = false;
   let prevX = 0;
+
+  document.querySelectorAll(".view-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".view-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      isInterior = btn.dataset.view === "interior";
+      cabin.visible = !isInterior;
+      if (isInterior) {
+        group.rotation.y = 0;
+        camera.position.set(-0.25, clearance + bodyH + 0.28, -0.36);
+        camera.lookAt(1.2, clearance + bodyH + 0.12, 0);
+      } else {
+        camera.position.set(4.5, 2.2, 4.5);
+        camera.lookAt(0, 0.55, 0);
+      }
+    });
+  });
 
   container.addEventListener("pointerdown", (e) => {
     isDragging = true;
@@ -355,7 +404,11 @@ function startInteractive3D(container, car) {
     if (!isDragging) return;
     const dx = e.clientX - prevX;
     prevX = e.clientX;
-    group.rotation.y += dx * 0.01;
+    if (isInterior) {
+      camera.rotation.y -= dx * 0.006;
+    } else {
+      group.rotation.y += dx * 0.01;
+    }
   });
 
   document.querySelectorAll(".color-dot").forEach((dot) => {
@@ -368,7 +421,7 @@ function startInteractive3D(container, car) {
 
   function animate() {
     activeAnimationId = requestAnimationFrame(animate);
-    if (!isDragging) group.rotation.y += 0.005;
+    if (!isDragging && !isInterior) group.rotation.y += 0.005;
     renderer.render(scene, camera);
   }
   animate();
@@ -382,6 +435,10 @@ function openModal(carId) {
 
   modalBody.innerHTML = `
     <div id="modal3DViewer" class="modal-viewer-wrap">
+      <div class="view-toggle">
+        <button class="view-btn active" data-view="exterior" type="button">3D Externo</button>
+        <button class="view-btn" data-view="interior" type="button">3D Interno</button>
+      </div>
       <span class="viewer-hint">Arraste para girar o modelo 3D</span>
     </div>
     <div class="modal-info">
