@@ -21,26 +21,40 @@
       <nav class="main-tabs" role="tablist" aria-label="Seções">
         <button class="tab-btn active" data-tab="catalog" role="tab" aria-selected="true">Catálogo</button>
         <button class="tab-btn" data-tab="compare" role="tab" aria-selected="false">Comparar Carros</button>
+        <button class="tab-btn" data-tab="ai" role="tab" aria-selected="false">Consultor IA</button>
       </nav>
 
       <div id="catalogControls" class="controls">
-        <div class="search-box">
-          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="11" cy="11" r="8"></circle>
-            <path d="m21 21-4.3-4.3"></path>
-          </svg>
-          <input
-            type="search"
-            id="searchInput"
-            placeholder="Buscar por modelo, marca ou motor..."
-            aria-label="Buscar carros"
-          />
+        <div class="search-row">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Buscar por modelo, marca ou motor..."
+              aria-label="Buscar carros"
+            />
+          </div>
+          <select id="yearFilter" class="year-select" aria-label="Filtrar por ano">
+            <option value="Todos">Todos os anos</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+            <option value="2021">2021</option>
+            <option value="2020">2020</option>
+          </select>
         </div>
 
         <div class="filters" role="group" aria-label="Filtrar por categoria">
           <button class="filter-btn active" data-category="Todos">Todos</button>
           <button class="filter-btn" data-category="SUV">SUV</button>
           <button class="filter-btn" data-category="Sedan">Sedan</button>
+          <button class="filter-btn" data-category="Hatch">Hatch</button>
           <button class="filter-btn" data-category="Esportivo">Esportivo</button>
           <button class="filter-btn" data-category="Elétrico">Elétrico</button>
         </div>
@@ -77,6 +91,56 @@
       <div id="verdictBox" class="verdict-box"></div>
       <div id="compareTableWrap" class="compare-table-wrap"></div>
     </section>
+
+    <section id="aiSection" class="ai-section hidden">
+      <div class="ai-card">
+        <h2>Consultor IA AutoBrasil</h2>
+        <p class="ai-subtitle">Responda 4 perguntas rápidas e nossa IA recomenda os melhores modelos para o seu perfil.</p>
+        <div class="ai-form">
+          <div class="select-group">
+            <label for="aiBudget">Quanto você quer gastar?</label>
+            <select id="aiBudget">
+              <option value="120000">Até R$ 120.000</option>
+              <option value="200000" selected>Até R$ 200.000</option>
+              <option value="320000">Até R$ 320.000</option>
+              <option value="1000000">Acima de R$ 320.000</option>
+            </select>
+          </div>
+          <div class="select-group">
+            <label for="aiEngine">Qual motorização prefere?</label>
+            <select id="aiEngine">
+              <option value="Qualquer">Qualquer</option>
+              <option value="Flex">Flex / Aspirado</option>
+              <option value="Turbo">Turbo</option>
+              <option value="Híbrido">Híbrido</option>
+              <option value="Elétrico">Elétrico</option>
+            </select>
+          </div>
+          <div class="select-group">
+            <label for="aiPurpose">Para qual fim?</label>
+            <select id="aiPurpose">
+              <option value="cidade">Cidade / Dia a dia</option>
+              <option value="familia">Família / Viagens</option>
+              <option value="esporte">Desempenho / Esporte</option>
+              <option value="economia">Economia máxima</option>
+            </select>
+          </div>
+          <div class="select-group">
+            <label for="aiCategory">Qual categoria prefere?</label>
+            <select id="aiCategory">
+              <option value="Qualquer">Qualquer</option>
+              <option value="Hatch">Hatch</option>
+              <option value="Sedan">Sedan</option>
+              <option value="SUV">SUV</option>
+              <option value="Elétrico">Elétrico</option>
+              <option value="Esportivo">Esportivo</option>
+            </select>
+          </div>
+        </div>
+        <button id="aiRecommendBtn" class="btn-primary" type="button">Recomendar com IA</button>
+      </div>
+      <div id="aiResults" class="ai-results"></div>
+    </section>
   </main>
 
   <div id="carModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -92,7 +156,7 @@
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
