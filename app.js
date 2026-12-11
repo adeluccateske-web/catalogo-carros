@@ -14,6 +14,9 @@ const cars = [
     consumption: "10,4 km/l (G) cidade",
     trunk: "476 litros",
     price: "R$ 192.990",
+    priceValue: 192990,
+    maintenance: "R$ 4.800 / ano",
+    maintenanceValue: 4800,
     image2d: "assets/compass.jpg",
     description: "Um dos SUVs médios mais vendidos do Brasil, combinando bom acabamento interno, pacote completo de assistência à condução e motor turbo eficiente."
   },
@@ -32,6 +35,10 @@ const cars = [
     consumption: "18,5 km/l (G) cidade",
     trunk: "470 litros",
     price: "R$ 198.890",
+    priceValue: 198890,
+    maintenance: "R$ 3.600 / ano",
+    maintenanceValue: 3600,
+    image2d: "assets/toyota_corolla-altis_brochure_218_720x430px.png",
     description: "Referência em confiabilidade e economia de combustível no segmento de sedans médios, com sistema híbrido flex pioneiro no mercado brasileiro."
   },
   {
@@ -49,7 +56,10 @@ const cars = [
     consumption: "330 km (Inmetro)",
     trunk: "345 litros",
     price: "R$ 179.800",
-    image2d: "assets/byd-dolphin.webp",
+    priceValue: 179800,
+    maintenance: "R$ 2.100 / ano",
+    maintenanceValue: 2100,
+    image2d: "assets/byd (2).jfif",
     description: "Hatchback 100% elétrico que popularizou os veículos a bateria no Brasil, com central multimídia giratória, teto panorâmico e recarga rápida."
   },
   {
@@ -67,6 +77,9 @@ const cars = [
     consumption: "7,8 km/l (G) cidade",
     trunk: "135 litros",
     price: "R$ 868.000",
+    priceValue: 868000,
+    maintenance: "R$ 18.500 / ano",
+    maintenanceValue: 18500,
     image2d: "assets/porsche-911.webp",
     description: "Ícone dos esportivos mundiais, entrega dirigibilidade precisa, motor traseiro biturbo e desempenho de pista com conforto para uso diário."
   },
@@ -85,6 +98,9 @@ const cars = [
     consumption: "12,1 km/l (G) cidade",
     trunk: "415 litros",
     price: "R$ 153.990",
+    priceValue: 153990,
+    maintenance: "R$ 3.900 / ano",
+    maintenanceValue: 3900,
     description: "SUV cupê compacto projetado no Brasil, com visual esportivo, painel digital configurável e ótimo espaço de porta-malas."
   },
   {
@@ -102,6 +118,9 @@ const cars = [
     consumption: "18,3 km/l (G) cidade",
     trunk: "495 litros",
     price: "R$ 265.900",
+    priceValue: 265900,
+    maintenance: "R$ 4.200 / ano",
+    maintenanceValue: 4200,
     description: "Sedan médio com foco em sofisticação e dinâmica apurada, equipado com sistema híbrido que prioriza a tração elétrica na maior parte do tempo."
   },
   {
@@ -119,6 +138,9 @@ const cars = [
     consumption: "338 km (Inmetro)",
     trunk: "318 litros",
     price: "R$ 293.950",
+    priceValue: 293950,
+    maintenance: "R$ 2.900 / ano",
+    maintenanceValue: 2900,
     description: "SUV compacto premium 100% elétrico com design escandinavo minimalista, materiais reciclados e foco máximo em segurança ativa."
   },
   {
@@ -136,6 +158,9 @@ const cars = [
     consumption: "6,2 km/l (G) cidade",
     trunk: "382 litros",
     price: "R$ 529.000",
+    priceValue: 529000,
+    maintenance: "R$ 14.200 / ano",
+    maintenanceValue: 14200,
     description: "O clássico muscle car norte-americano em sua geração mais moderna, mantendo o ronco inconfundível do motor V8 aspirado."
   }
 ];
@@ -485,6 +510,116 @@ function closeModal() {
 searchInput.addEventListener("input", (e) => {
   searchTerm = e.target.value;
   renderCars();
+
+// --- Comparativo e Abas ---
+const tabButtons = document.querySelectorAll(".tab-btn");
+const catalogSection = document.getElementById("catalogSection");
+const catalogControls = document.getElementById("catalogControls");
+const compareSection = document.getElementById("compareSection");
+const compareCarA = document.getElementById("compareCarA");
+const compareCarB = document.getElementById("compareCarB");
+const verdictBox = document.getElementById("verdictBox");
+const compareTableWrap = document.getElementById("compareTableWrap");
+
+tabButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    tabButtons.forEach((b) => {
+      b.classList.remove("active");
+      b.setAttribute("aria-selected", "false");
+    });
+    btn.classList.add("active");
+    btn.setAttribute("aria-selected", "true");
+
+    const isCompare = btn.dataset.tab === "compare";
+    catalogSection.classList.toggle("hidden", isCompare);
+    catalogControls.classList.toggle("hidden", isCompare);
+    compareSection.classList.toggle("hidden", !isCompare);
+  });
+});
+
+function initCompare() {
+  const options = cars
+    .map((c) => `<option value="${c.id}">${c.brand} ${c.model} (${c.category})</option>`)
+    .join("");
+  compareCarA.innerHTML = options;
+  compareCarB.innerHTML = options;
+  compareCarA.value = "1";
+  compareCarB.value = "3";
+  renderCompare();
+}
+
+function renderCompare() {
+  const carA = cars.find((c) => c.id === Number(compareCarA.value));
+  const carB = cars.find((c) => c.id === Number(compareCarB.value));
+  if (!carA || !carB) return;
+
+  const priceWinnerA = carA.priceValue < carB.priceValue;
+  const priceWinnerB = carB.priceValue < carA.priceValue;
+  const maintWinnerA = carA.maintenanceValue < carB.maintenanceValue;
+  const maintWinnerB = carB.maintenanceValue < carA.maintenanceValue;
+
+  const totalA = carA.priceValue + carA.maintenanceValue * 3;
+  const totalB = carB.priceValue + carB.maintenanceValue * 3;
+
+  let verdictText = "";
+  if (carA.id === carB.id) {
+    verdictText = "Selecione dois modelos diferentes para ver o veredito de custo-benefício.";
+  } else if (totalA < totalB) {
+    const diff = (totalB - totalA).toLocaleString("pt-BR");
+    verdictText = `<strong>${carA.brand} ${carA.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carB.brand} ${carB.model}.`;
+  } else {
+    const diff = (totalA - totalB).toLocaleString("pt-BR");
+    verdictText = `<strong>${carB.brand} ${carB.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carA.brand} ${carA.model}.`;
+  }
+
+  verdictBox.innerHTML = `
+    <h3>Veredito Custo-Benefício</h3>
+    <p>${verdictText}</p>
+  `;
+
+  compareTableWrap.innerHTML = `
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Especificação</th>
+          <th>${carA.brand} ${carA.model}</th>
+          <th>${carB.brand} ${carB.model}</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Preço estimado</td>
+          <td class="${priceWinnerA ? "winner" : ""}">${carA.price}</td>
+          <td class="${priceWinnerB ? "winner" : ""}">${carB.price}</td>
+        </tr>
+        <tr>
+          <td>Manutenção anual est.</td>
+          <td class="${maintWinnerA ? "winner" : ""}">${carA.maintenance}</td>
+          <td class="${maintWinnerB ? "winner" : ""}">${carB.maintenance}</td>
+        </tr>
+        <tr>
+          <td>Motor</td>
+          <td>${carA.engine}</td>
+          <td>${carB.engine}</td>
+        </tr>
+        <tr>
+          <td>Potência</td>
+          <td>${carA.power}</td>
+          <td>${carB.power}</td>
+        </tr>
+        <tr>
+          <td>Consumo / Autonomia</td>
+          <td>${carA.consumption}</td>
+          <td>${carB.consumption}</td>
+        </tr>
+      </tbody>
+    </table>
+  `;
+}
+
+compareCarA.addEventListener("change", renderCompare);
+compareCarB.addEventListener("change", renderCompare);
+initCompare();
 });
 
 filterButtons.forEach((btn) => {
@@ -493,6 +628,116 @@ filterButtons.forEach((btn) => {
     btn.classList.add("active");
     activeCategory = btn.dataset.category;
     renderCars();
+
+// --- Comparativo e Abas ---
+const tabButtons = document.querySelectorAll(".tab-btn");
+const catalogSection = document.getElementById("catalogSection");
+const catalogControls = document.getElementById("catalogControls");
+const compareSection = document.getElementById("compareSection");
+const compareCarA = document.getElementById("compareCarA");
+const compareCarB = document.getElementById("compareCarB");
+const verdictBox = document.getElementById("verdictBox");
+const compareTableWrap = document.getElementById("compareTableWrap");
+
+tabButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    tabButtons.forEach((b) => {
+      b.classList.remove("active");
+      b.setAttribute("aria-selected", "false");
+    });
+    btn.classList.add("active");
+    btn.setAttribute("aria-selected", "true");
+
+    const isCompare = btn.dataset.tab === "compare";
+    catalogSection.classList.toggle("hidden", isCompare);
+    catalogControls.classList.toggle("hidden", isCompare);
+    compareSection.classList.toggle("hidden", !isCompare);
+  });
+});
+
+function initCompare() {
+  const options = cars
+    .map((c) => `<option value="${c.id}">${c.brand} ${c.model} (${c.category})</option>`)
+    .join("");
+  compareCarA.innerHTML = options;
+  compareCarB.innerHTML = options;
+  compareCarA.value = "1";
+  compareCarB.value = "3";
+  renderCompare();
+}
+
+function renderCompare() {
+  const carA = cars.find((c) => c.id === Number(compareCarA.value));
+  const carB = cars.find((c) => c.id === Number(compareCarB.value));
+  if (!carA || !carB) return;
+
+  const priceWinnerA = carA.priceValue < carB.priceValue;
+  const priceWinnerB = carB.priceValue < carA.priceValue;
+  const maintWinnerA = carA.maintenanceValue < carB.maintenanceValue;
+  const maintWinnerB = carB.maintenanceValue < carA.maintenanceValue;
+
+  const totalA = carA.priceValue + carA.maintenanceValue * 3;
+  const totalB = carB.priceValue + carB.maintenanceValue * 3;
+
+  let verdictText = "";
+  if (carA.id === carB.id) {
+    verdictText = "Selecione dois modelos diferentes para ver o veredito de custo-benefício.";
+  } else if (totalA < totalB) {
+    const diff = (totalB - totalA).toLocaleString("pt-BR");
+    verdictText = `<strong>${carA.brand} ${carA.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carB.brand} ${carB.model}.`;
+  } else {
+    const diff = (totalA - totalB).toLocaleString("pt-BR");
+    verdictText = `<strong>${carB.brand} ${carB.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carA.brand} ${carA.model}.`;
+  }
+
+  verdictBox.innerHTML = `
+    <h3>Veredito Custo-Benefício</h3>
+    <p>${verdictText}</p>
+  `;
+
+  compareTableWrap.innerHTML = `
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Especificação</th>
+          <th>${carA.brand} ${carA.model}</th>
+          <th>${carB.brand} ${carB.model}</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Preço estimado</td>
+          <td class="${priceWinnerA ? "winner" : ""}">${carA.price}</td>
+          <td class="${priceWinnerB ? "winner" : ""}">${carB.price}</td>
+        </tr>
+        <tr>
+          <td>Manutenção anual est.</td>
+          <td class="${maintWinnerA ? "winner" : ""}">${carA.maintenance}</td>
+          <td class="${maintWinnerB ? "winner" : ""}">${carB.maintenance}</td>
+        </tr>
+        <tr>
+          <td>Motor</td>
+          <td>${carA.engine}</td>
+          <td>${carB.engine}</td>
+        </tr>
+        <tr>
+          <td>Potência</td>
+          <td>${carA.power}</td>
+          <td>${carB.power}</td>
+        </tr>
+        <tr>
+          <td>Consumo / Autonomia</td>
+          <td>${carA.consumption}</td>
+          <td>${carB.consumption}</td>
+        </tr>
+      </tbody>
+    </table>
+  `;
+}
+
+compareCarA.addEventListener("change", renderCompare);
+compareCarB.addEventListener("change", renderCompare);
+initCompare();
   });
 });
 
@@ -502,6 +747,116 @@ clearFiltersBtn.addEventListener("click", () => {
   searchInput.value = "";
   filterButtons.forEach((b) => b.classList.toggle("active", b.dataset.category === "Todos"));
   renderCars();
+
+// --- Comparativo e Abas ---
+const tabButtons = document.querySelectorAll(".tab-btn");
+const catalogSection = document.getElementById("catalogSection");
+const catalogControls = document.getElementById("catalogControls");
+const compareSection = document.getElementById("compareSection");
+const compareCarA = document.getElementById("compareCarA");
+const compareCarB = document.getElementById("compareCarB");
+const verdictBox = document.getElementById("verdictBox");
+const compareTableWrap = document.getElementById("compareTableWrap");
+
+tabButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    tabButtons.forEach((b) => {
+      b.classList.remove("active");
+      b.setAttribute("aria-selected", "false");
+    });
+    btn.classList.add("active");
+    btn.setAttribute("aria-selected", "true");
+
+    const isCompare = btn.dataset.tab === "compare";
+    catalogSection.classList.toggle("hidden", isCompare);
+    catalogControls.classList.toggle("hidden", isCompare);
+    compareSection.classList.toggle("hidden", !isCompare);
+  });
+});
+
+function initCompare() {
+  const options = cars
+    .map((c) => `<option value="${c.id}">${c.brand} ${c.model} (${c.category})</option>`)
+    .join("");
+  compareCarA.innerHTML = options;
+  compareCarB.innerHTML = options;
+  compareCarA.value = "1";
+  compareCarB.value = "3";
+  renderCompare();
+}
+
+function renderCompare() {
+  const carA = cars.find((c) => c.id === Number(compareCarA.value));
+  const carB = cars.find((c) => c.id === Number(compareCarB.value));
+  if (!carA || !carB) return;
+
+  const priceWinnerA = carA.priceValue < carB.priceValue;
+  const priceWinnerB = carB.priceValue < carA.priceValue;
+  const maintWinnerA = carA.maintenanceValue < carB.maintenanceValue;
+  const maintWinnerB = carB.maintenanceValue < carA.maintenanceValue;
+
+  const totalA = carA.priceValue + carA.maintenanceValue * 3;
+  const totalB = carB.priceValue + carB.maintenanceValue * 3;
+
+  let verdictText = "";
+  if (carA.id === carB.id) {
+    verdictText = "Selecione dois modelos diferentes para ver o veredito de custo-benefício.";
+  } else if (totalA < totalB) {
+    const diff = (totalB - totalA).toLocaleString("pt-BR");
+    verdictText = `<strong>${carA.brand} ${carA.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carB.brand} ${carB.model}.`;
+  } else {
+    const diff = (totalA - totalB).toLocaleString("pt-BR");
+    verdictText = `<strong>${carB.brand} ${carB.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carA.brand} ${carA.model}.`;
+  }
+
+  verdictBox.innerHTML = `
+    <h3>Veredito Custo-Benefício</h3>
+    <p>${verdictText}</p>
+  `;
+
+  compareTableWrap.innerHTML = `
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Especificação</th>
+          <th>${carA.brand} ${carA.model}</th>
+          <th>${carB.brand} ${carB.model}</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Preço estimado</td>
+          <td class="${priceWinnerA ? "winner" : ""}">${carA.price}</td>
+          <td class="${priceWinnerB ? "winner" : ""}">${carB.price}</td>
+        </tr>
+        <tr>
+          <td>Manutenção anual est.</td>
+          <td class="${maintWinnerA ? "winner" : ""}">${carA.maintenance}</td>
+          <td class="${maintWinnerB ? "winner" : ""}">${carB.maintenance}</td>
+        </tr>
+        <tr>
+          <td>Motor</td>
+          <td>${carA.engine}</td>
+          <td>${carB.engine}</td>
+        </tr>
+        <tr>
+          <td>Potência</td>
+          <td>${carA.power}</td>
+          <td>${carB.power}</td>
+        </tr>
+        <tr>
+          <td>Consumo / Autonomia</td>
+          <td>${carA.consumption}</td>
+          <td>${carB.consumption}</td>
+        </tr>
+      </tbody>
+    </table>
+  `;
+}
+
+compareCarA.addEventListener("change", renderCompare);
+compareCarB.addEventListener("change", renderCompare);
+initCompare();
 });
 
 carsGrid.addEventListener("click", (e) => {
@@ -528,3 +883,113 @@ document.addEventListener("keydown", (e) => {
 });
 
 renderCars();
+
+// --- Comparativo e Abas ---
+const tabButtons = document.querySelectorAll(".tab-btn");
+const catalogSection = document.getElementById("catalogSection");
+const catalogControls = document.getElementById("catalogControls");
+const compareSection = document.getElementById("compareSection");
+const compareCarA = document.getElementById("compareCarA");
+const compareCarB = document.getElementById("compareCarB");
+const verdictBox = document.getElementById("verdictBox");
+const compareTableWrap = document.getElementById("compareTableWrap");
+
+tabButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    tabButtons.forEach((b) => {
+      b.classList.remove("active");
+      b.setAttribute("aria-selected", "false");
+    });
+    btn.classList.add("active");
+    btn.setAttribute("aria-selected", "true");
+
+    const isCompare = btn.dataset.tab === "compare";
+    catalogSection.classList.toggle("hidden", isCompare);
+    catalogControls.classList.toggle("hidden", isCompare);
+    compareSection.classList.toggle("hidden", !isCompare);
+  });
+});
+
+function initCompare() {
+  const options = cars
+    .map((c) => `<option value="${c.id}">${c.brand} ${c.model} (${c.category})</option>`)
+    .join("");
+  compareCarA.innerHTML = options;
+  compareCarB.innerHTML = options;
+  compareCarA.value = "1";
+  compareCarB.value = "3";
+  renderCompare();
+}
+
+function renderCompare() {
+  const carA = cars.find((c) => c.id === Number(compareCarA.value));
+  const carB = cars.find((c) => c.id === Number(compareCarB.value));
+  if (!carA || !carB) return;
+
+  const priceWinnerA = carA.priceValue < carB.priceValue;
+  const priceWinnerB = carB.priceValue < carA.priceValue;
+  const maintWinnerA = carA.maintenanceValue < carB.maintenanceValue;
+  const maintWinnerB = carB.maintenanceValue < carA.maintenanceValue;
+
+  const totalA = carA.priceValue + carA.maintenanceValue * 3;
+  const totalB = carB.priceValue + carB.maintenanceValue * 3;
+
+  let verdictText = "";
+  if (carA.id === carB.id) {
+    verdictText = "Selecione dois modelos diferentes para ver o veredito de custo-benefício.";
+  } else if (totalA < totalB) {
+    const diff = (totalB - totalA).toLocaleString("pt-BR");
+    verdictText = `<strong>${carA.brand} ${carA.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carB.brand} ${carB.model}.`;
+  } else {
+    const diff = (totalA - totalB).toLocaleString("pt-BR");
+    verdictText = `<strong>${carB.brand} ${carB.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carA.brand} ${carA.model}.`;
+  }
+
+  verdictBox.innerHTML = `
+    <h3>Veredito Custo-Benefício</h3>
+    <p>${verdictText}</p>
+  `;
+
+  compareTableWrap.innerHTML = `
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Especificação</th>
+          <th>${carA.brand} ${carA.model}</th>
+          <th>${carB.brand} ${carB.model}</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Preço estimado</td>
+          <td class="${priceWinnerA ? "winner" : ""}">${carA.price}</td>
+          <td class="${priceWinnerB ? "winner" : ""}">${carB.price}</td>
+        </tr>
+        <tr>
+          <td>Manutenção anual est.</td>
+          <td class="${maintWinnerA ? "winner" : ""}">${carA.maintenance}</td>
+          <td class="${maintWinnerB ? "winner" : ""}">${carB.maintenance}</td>
+        </tr>
+        <tr>
+          <td>Motor</td>
+          <td>${carA.engine}</td>
+          <td>${carB.engine}</td>
+        </tr>
+        <tr>
+          <td>Potência</td>
+          <td>${carA.power}</td>
+          <td>${carB.power}</td>
+        </tr>
+        <tr>
+          <td>Consumo / Autonomia</td>
+          <td>${carA.consumption}</td>
+          <td>${carB.consumption}</td>
+        </tr>
+      </tbody>
+    </table>
+  `;
+}
+
+compareCarA.addEventListener("change", renderCompare);
+compareCarB.addEventListener("change", renderCompare);
+initCompare();

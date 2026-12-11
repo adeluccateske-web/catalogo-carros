@@ -18,7 +18,12 @@
         <p>Explore SUVs, Sedans, Esportivos e Elétricos populares no Brasil com ficha técnica completa.</p>
       </div>
 
-      <div class="controls">
+      <nav class="main-tabs" role="tablist" aria-label="Seções">
+        <button class="tab-btn active" data-tab="catalog" role="tab" aria-selected="true">Catálogo</button>
+        <button class="tab-btn" data-tab="compare" role="tab" aria-selected="false">Comparar Carros</button>
+      </nav>
+
+      <div id="catalogControls" class="controls">
         <div class="search-box">
           <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="11" cy="11" r="8"></circle>
@@ -44,16 +49,34 @@
   </header>
 
   <main class="container">
-    <div class="results-bar">
-      <span id="resultsCount">8 modelos encontrados</span>
-    </div>
+    <section id="catalogSection">
+      <div class="results-bar">
+        <span id="resultsCount">8 modelos encontrados</span>
+      </div>
 
-    <section id="carsGrid" class="cars-grid" aria-live="polite"></section>
+      <section id="carsGrid" class="cars-grid" aria-live="polite"></section>
 
-    <div id="emptyState" class="empty-state hidden">
-      <p>Nenhum modelo encontrado para sua busca.</p>
-      <button id="clearFiltersBtn" class="btn-secondary">Limpar filtros</button>
-    </div>
+      <div id="emptyState" class="empty-state hidden">
+        <p>Nenhum modelo encontrado para sua busca.</p>
+        <button id="clearFiltersBtn" class="btn-secondary">Limpar filtros</button>
+      </div>
+    </section>
+
+    <section id="compareSection" class="compare-section hidden">
+      <div class="compare-selectors">
+        <div class="select-group">
+          <label for="compareCarA">Modelo 1</label>
+          <select id="compareCarA"></select>
+        </div>
+        <div class="select-group">
+          <label for="compareCarB">Modelo 2</label>
+          <select id="compareCarB"></select>
+        </div>
+      </div>
+
+      <div id="verdictBox" class="verdict-box"></div>
+      <div id="compareTableWrap" class="compare-table-wrap"></div>
+    </section>
   </main>
 
   <div id="carModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
