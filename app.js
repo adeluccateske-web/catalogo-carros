@@ -1,4 +1,4 @@
-
+﻿
 const cars = [
   {
     id: 1,
@@ -9,7 +9,7 @@ const cars = [
     color: "#1e3a5f",
     image2d: "assets/compass.jpg",
     trunk: "476 litros",
-    description: "Um dos SUVs médios mais vendidos do Brasil, combinando acabamento refinado, pacote completo de assistência à condução e motor turbo.",
+    description: "Um dos SUVs mÃ©dios mais vendidos do Brasil, combinando acabamento refinado, pacote completo de assistÃªncia Ã  conduÃ§Ã£o e motor turbo.",
     versions: [
       {
         name: "Longitude T270",
@@ -23,7 +23,7 @@ const cars = [
         wheelbase: "2.636 mm",
         wheelbaseValue: 2636,
         drivetrain: "Dianteira (4x2)",
-        transmission: "Automático 6 marchas",
+        transmission: "AutomÃ¡tico 6 marchas",
         acceleration: "8,8 s (0-100 km/h)",
         consumption: "10,4 km/l (G) cidade",
         consumptionValue: 10.4,
@@ -44,7 +44,7 @@ const cars = [
         wheelbase: "2.636 mm",
         wheelbaseValue: 2636,
         drivetrain: "Integral (4x4)",
-        transmission: "Automático 9 marchas",
+        transmission: "AutomÃ¡tico 9 marchas",
         acceleration: "6,3 s (0-100 km/h)",
         consumption: "8,3 km/l (G) cidade",
         consumptionValue: 8.3,
@@ -65,7 +65,7 @@ const cars = [
         wheelbase: "2.636 mm",
         wheelbaseValue: 2636,
         drivetrain: "Dianteira (4x2)",
-        transmission: "Automático 6 marchas",
+        transmission: "AutomÃ¡tico 6 marchas",
         acceleration: "8,9 s (0-100 km/h)",
         consumption: "10,4 km/l (G) cidade",
         consumptionValue: 10.4,
@@ -85,12 +85,12 @@ const cars = [
     color: "#cbd5e1",
     image2d: "assets/toyota_corolla-altis_brochure_218_720x430px.png",
     trunk: "470 litros",
-    description: "Referência em confiabilidade e economia de combustível no segmento de sedans médios, com sistema híbrido flex pioneiro no mercado brasileiro.",
+    description: "ReferÃªncia em confiabilidade e economia de combustÃ­vel no segmento de sedans mÃ©dios, com sistema hÃ­brido flex pioneiro no mercado brasileiro.",
     versions: [
       {
         name: "Altis Hybrid Premium",
         year: 2026,
-        engine: "1.8 Híbrido Flex",
+        engine: "1.8 HÃ­brido Flex",
         power: "122 cv",
         torque: "16,6 kgfm",
         torqueValue: 16.6,
@@ -157,16 +157,16 @@ const cars = [
     brand: "BYD",
     model: "Dolphin",
     shape: "electric-hatch",
-    category: "Elétrico",
+    category: "ElÃ©trico",
     color: "#06b6d4",
     image2d: "assets/byd (2).jfif",
     trunk: "345 litros",
-    description: "Hatchback 100% elétrico que popularizou os veículos a bateria no Brasil, com central multimídia giratória, teto panorâmico e recarga rápida.",
+    description: "Hatchback 100% elÃ©trico que popularizou os veÃ­culos a bateria no Brasil, com central multimÃ­dia giratÃ³ria, teto panorÃ¢mico e recarga rÃ¡pida.",
     versions: [
       {
         name: "Plus (60,5 kWh)",
         year: 2026,
-        engine: "Elétrico Dianteiro",
+        engine: "ElÃ©trico Dianteiro",
         power: "204 cv",
         torque: "31,6 kgfm",
         torqueValue: 31.6,
@@ -175,7 +175,7 @@ const cars = [
         wheelbase: "2.700 mm",
         wheelbaseValue: 2700,
         drivetrain: "Dianteira (FWD)",
-        transmission: "Automático 1 marcha",
+        transmission: "AutomÃ¡tico 1 marcha",
         acceleration: "7,0 s (0-100 km/h)",
         consumption: "330 km / 5,4 km/kWh",
         consumptionValue: 22.0,
@@ -187,7 +187,7 @@ const cars = [
       {
         name: "GS (44,9 kWh)",
         year: 2025,
-        engine: "Elétrico Dianteiro",
+        engine: "ElÃ©trico Dianteiro",
         power: "95 cv",
         torque: "18,3 kgfm",
         torqueValue: 18.3,
@@ -196,7 +196,7 @@ const cars = [
         wheelbase: "2.700 mm",
         wheelbaseValue: 2700,
         drivetrain: "Dianteira (FWD)",
-        transmission: "Automático 1 marcha",
+        transmission: "AutomÃ¡tico 1 marcha",
         acceleration: "10,9 s (0-100 km/h)",
         consumption: "291 km / 6,4 km/kWh",
         consumptionValue: 24.5,
@@ -206,7 +206,8 @@ const cars = [
         maintenanceValue: 1900
       }
     ]
-  }, {
+  },
+  {
     id: 4,
     brand: "Porsche",
     model: "911",
@@ -215,7 +216,7 @@ const cars = [
     color: "#dc2626",
     image2d: "assets/porsche-911.webp",
     trunk: "135 litros",
-    description: "Ícone dos esportivos mundiais, entrega dirigibilidade precisa, motor traseiro biturbo e desempenho de pista com conforto para uso diário.",
+    description: "Ãcone dos esportivos mundiais, entrega dirigibilidade precisa, motor traseiro biturbo e desempenho de pista com conforto para uso diÃ¡rio.",
     versions: [
       {
         name: "Carrera",
@@ -241,7 +242,7 @@ const cars = [
       {
         name: "Carrera GTS T-Hybrid",
         year: 2026,
-        engine: "3.6 Boxer Turbo Híbrido",
+        engine: "3.6 Boxer Turbo HÃ­brido",
         power: "541 cv",
         torque: "62,2 kgfm",
         torqueValue: 62.2,
@@ -268,9 +269,9 @@ const cars = [
     shape: "suv-coupe",
     category: "SUV",
     color: "#475569",
-    image2d: "assets/nivus-highline.jpg",
+    image2d: "assets/nivus.jpg",
     trunk: "415 litros",
-    description: "SUV cupê compacto projetado no Brasil, com visual esportivo, painel digital configurável e ótimo espaço de porta-malas.",
+    description: "SUV cupÃª compacto projetado no Brasil, com visual esportivo, painel digital configurÃ¡vel e Ã³timo espaÃ§o de porta-malas.",
     versions: [
       {
         name: "Highline 200 TSI",
@@ -284,94 +285,7 @@ const cars = [
         wheelbase: "2.566 mm",
         wheelbaseValue: 2566,
         drivetrain: "Dianteira (FWD)",
-        transmission: "Automático 6 marchas",
-        acceleration: "9,9 s (0-100 km/h)",
-        consumption: "12,1 km/l (G) cidade",
-        consumptionValue: 12.1,
-        price: "R$ 153.990",
-        priceValue: 153990,
-        maintenance: "R$ 3.900 / ano",
-        maintenanceValue: 3900
-      },
-      {
-        name: "GTS 250 TSI",
-        year: 2026,
-        engine: "1.4 250 TSI Flex",
-        power: "150 cv",
-        torque: "25,5 kgfm",
-        torqueValue: 25.5,
-        topSpeed: "202 km/h",
-        wheelbase: "2.566 mm",
-        wheelbaseValue: 2566,
-        drivetrain: "Dianteira (FWD)",
-        transmission: "Automático 6 marchas",
-        acceleration: "8,7 s (0-100 km/h)",
-        consumption: "11,5 km/l (G) cidade",
-        consumptionValue: 11.5,
-        price: "R$ 174.990",
-        priceValue: 174990,
-        maintenance: "R$ 4.200 / ano",
-        maintenanceValue: 4200
-      }
-    ]
-  },
-  {
-    id: 6,
-    brand: "Volkswagen",
-    model: "Polo",
-    shape: "hatch",
-    category: "Hatch",
-    color: "#2563eb",
-    image2d: "assets/polo.jpg",
-    trunk: "300 litros",
-    description: "Hatch compacto com boa dirigibilidade, motores eficientes e ampla oferta de versões no mercado brasileiro.",
-    versions: [
-      {
-        name: "Highline 170 TSI",
-        year: 2026,
-        engine: "1.0 170 TSI Flex",
-        power: "116 cv",
-        torque: "16,8 kgfm",
-        torqueValue: 16.8,
-        topSpeed: "192 km/h",
-        topSpeedValue: 192,
-        wheelbase: "2.566 mm",
-        wheelbaseValue: 2566,
-        drivetrain: "Dianteira (FWD)",
-        transmission: "Automático 6 marchas",
-        acceleration: "10,5 s (0-100 km/h)",
-        consumption: "12,5 km/l (G) cidade",
-        consumptionValue: 12.5,
-        price: "R$ 123.990",
-        priceValue: 123990,
-        maintenance: "R$ 3.200 / ano",
-        maintenanceValue: 3200
-      }
-    ]
-  }, {
-    id: 5,
-    brand: "Volkswagen",
-    model: "Nivus",
-    shape: "suv-coupe",
-    category: "SUV",
-    color: "#475569",
-    image2d: "assets/nivus-highline.jpg",
-    trunk: "415 litros",
-    description: "SUV cupê compacto projetado no Brasil, com visual esportivo, painel digital configurável e ótimo espaço de porta-malas.",
-    versions: [
-      {
-        name: "Highline 200 TSI",
-        year: 2026,
-        engine: "1.0 200 TSI Flex",
-        power: "128 cv",
-        torque: "20,4 kgfm",
-        torqueValue: 20.4,
-        topSpeed: "192 km/h",
-        topSpeedValue: 192,
-        wheelbase: "2.566 mm",
-        wheelbaseValue: 2566,
-        drivetrain: "Dianteira (FWD)",
-        transmission: "Automático 6 marchas",
+        transmission: "AutomÃ¡tico 6 marchas",
         acceleration: "9,9 s (0-100 km/h)",
         consumption: "12,1 km/l (G) cidade",
         consumptionValue: 12.1,
@@ -392,7 +306,7 @@ const cars = [
         wheelbase: "2.566 mm",
         wheelbaseValue: 2566,
         drivetrain: "Dianteira (FWD)",
-        transmission: "Automático 6 marchas",
+        transmission: "AutomÃ¡tico 6 marchas",
         acceleration: "8,4 s (0-100 km/h)",
         consumption: "11,2 km/l (G) cidade",
         consumptionValue: 11.2,
@@ -409,10 +323,11 @@ const cars = [
         torque: "20,4 kgfm",
         torqueValue: 20.4,
         topSpeed: "190 km/h",
+        topSpeedValue: 190,
         wheelbase: "2.566 mm",
         wheelbaseValue: 2566,
         drivetrain: "Dianteira (FWD)",
-        transmission: "Automático 6 marchas",
+        transmission: "AutomÃ¡tico 6 marchas",
         acceleration: "10,0 s (0-100 km/h)",
         consumption: "12,1 km/l (G) cidade",
         consumptionValue: 12.1,
@@ -432,12 +347,12 @@ const cars = [
     color: "#1e293b",
     image2d: "assets/civic-touring.jpg",
     trunk: "495 litros",
-    description: "Sedan médio com foco em sofisticação e dinâmica apurada, equipado com sistema híbrido que prioriza a tração elétrica na maior parte do tempo.",
+    description: "Sedan mÃ©dio com foco em sofisticaÃ§Ã£o e dinÃ¢mica apurada, equipado com sistema hÃ­brido que prioriza a traÃ§Ã£o elÃ©trica na maior parte do tempo.",
     versions: [
       {
         name: "Touring e:HEV",
         year: 2026,
-        engine: "2.0 Híbrido",
+        engine: "2.0 HÃ­brido",
         power: "184 cv",
         torque: "32,1 kgfm",
         torqueValue: 32.1,
@@ -483,24 +398,25 @@ const cars = [
     brand: "Volvo",
     model: "EX30",
     shape: "suv-electric",
-    category: "Elétrico",
+    category: "ElÃ©trico",
     color: "#eab308",
     image2d: "assets/volvo-ex30.jpg",
     trunk: "318 litros",
-    description: "SUV compacto premium 100% elétrico com design escandinavo minimalista, materiais reciclados e foco máximo em segurança ativa.",
+    description: "SUV compacto premium 100% elÃ©trico com design escandinavo minimalista, materiais reciclados e foco mÃ¡ximo em seguranÃ§a ativa.",
     versions: [
       {
         name: "Ultra Extended Range",
         year: 2026,
-        engine: "Elétrico Traseiro (69 kWh)",
+        engine: "ElÃ©trico Traseiro (69 kWh)",
         power: "272 cv",
         torque: "35,0 kgfm",
         torqueValue: 35.0,
         topSpeed: "180 km/h",
+        topSpeedValue: 180,
         wheelbase: "2.650 mm",
         wheelbaseValue: 2650,
         drivetrain: "Traseira (RWD)",
-        transmission: "Automático 1 marcha",
+        transmission: "AutomÃ¡tico 1 marcha",
         acceleration: "5,3 s (0-100 km/h)",
         consumption: "338 km / 4,9 km/kWh",
         consumptionValue: 20.5,
@@ -512,15 +428,16 @@ const cars = [
       {
         name: "Core Single Engine",
         year: 2025,
-        engine: "Elétrico Traseiro (51 kWh)",
+        engine: "ElÃ©trico Traseiro (51 kWh)",
         power: "272 cv",
         torque: "35,0 kgfm",
         torqueValue: 35.0,
         topSpeed: "180 km/h",
+        topSpeedValue: 180,
         wheelbase: "2.650 mm",
         wheelbaseValue: 2650,
         drivetrain: "Traseira (RWD)",
-        transmission: "Automático 1 marcha",
+        transmission: "AutomÃ¡tico 1 marcha",
         acceleration: "5,7 s (0-100 km/h)",
         consumption: "250 km / 4,9 km/kWh",
         consumptionValue: 20.5,
@@ -531,111 +448,316 @@ const cars = [
       }
     ]
   },
-
+  {
+    id: 8,
+    brand: "Ford",
+    model: "Mustang",
+    shape: "muscle",
+    category: "Esportivo",
+    color: "#2563eb",
+    image2d: "assets/mustang-gt.jpg",
+    trunk: "382 litros",
+    description: "O clÃ¡ssico muscle car norte-americano em sua geraÃ§Ã£o mais moderna, mantendo o ronco inconfundÃ­vel do motor V8 aspirado.",
+    versions: [
+      {
+        name: "GT Performance V8",
+        year: 2026,
+        engine: "5.0 V8 Coyote",
+        power: "488 cv",
+        torque: "57,5 kgfm",
+        torqueValue: 57.5,
+        topSpeed: "250 km/h",
+        topSpeedValue: 250,
+        wheelbase: "2.719 mm",
+        wheelbaseValue: 2719,
+        drivetrain: "Traseira (RWD)",
+        transmission: "AutomÃ¡tico 10 marchas",
+        acceleration: "4,3 s (0-100 km/h)",
+        consumption: "6,2 km/l (G) cidade",
+        consumptionValue: 6.2,
+        price: "R$ 529.000",
+        priceValue: 529000,
+        maintenance: "R$ 14.200 / ano",
+        maintenanceValue: 14200
+      },
+      {
+        name: "Dark Horse V8",
+        year: 2026,
+        engine: "5.0 V8 Coyote Tuned",
+        power: "507 cv",
+        torque: "57,8 kgfm",
+        torqueValue: 57.8,
+        topSpeed: "267 km/h",
+        topSpeedValue: 267,
+        wheelbase: "2.719 mm",
+        wheelbaseValue: 2719,
+        drivetrain: "Traseira (RWD + Torsen)",
+        transmission: "Manual Tremec 6m",
+        acceleration: "4,1 s (0-100 km/h)",
+        consumption: "5,9 km/l (G) cidade",
+        consumptionValue: 5.9,
+        price: "R$ 589.000",
+        priceValue: 589000,
+        maintenance: "R$ 16.000 / ano",
+        maintenanceValue: 16000
+      }
+    ]
+  },
   {
     id: 9,
-    brand: "Peugeot",
-    model: "208",
+    brand: "Volkswagen",
+    model: "Polo",
+    shape: "hatch",
     category: "Hatch",
-    year: 2026,
-    years: [2020, 2021, 2022, 2023, 2024, 2025, 2026],
-    color: "#64748b",
-    engine: "1.0 Turbo 200 Flex",
-    power: "130 cv",
-    torque: "20,4 kgfm",
-    transmission: "CVT 7 marchas",
-    acceleration: "9,0 s (0-100 km/h)",
-    consumption: "12,5 km/l (G) cidade",
-    trunk: "265 litros",
-    price: "R$ 114.990",
-    priceValue: 114990,
-    maintenance: "R$ 3.400 / ano",
-    maintenanceValue: 3400,
-    image2d: "assets/peugeot-208.jpg",
+    color: "#dc2626",
+    image2d: "assets/vw-polo.jpg",
+    trunk: "300 litros",
+    description: "Um dos hatches mais vendidos do paÃ­s, destacado pela plataforma modular MQB, Ã³tima dirigibilidade e versÃµes turbo eficientes.",
     versions: [
-      { name: "Active 1.0 Firefly", engine: "1.0 Aspirado Flex", power: "75 cv", price: "R$ 89.990", priceValue: 89990 },
-      { name: "Allure 1.0 Turbo", engine: "1.0 Turbo 200 Flex", power: "130 cv", price: "R$ 104.990", priceValue: 104990 },
-      { name: "GT 1.0 Turbo", engine: "1.0 Turbo 200 Flex", power: "130 cv", price: "R$ 114.990", priceValue: 114990 }
-    ],
-    description: "Hatch compacto com design europeu marcante, i-Cockpit 3D e ótimo desempenho nas versões Turbo 200 (disponível de 2020 a 2026)."
+      {
+        name: "Highline 170 TSI",
+        year: 2026,
+        engine: "1.0 170 TSI Flex",
+        power: "116 cv",
+        torque: "16,8 kgfm",
+        torqueValue: 16.8,
+        topSpeed: "195 km/h",
+        topSpeedValue: 195,
+        wheelbase: "2.566 mm",
+        wheelbaseValue: 2566,
+        drivetrain: "Dianteira (FWD)",
+        transmission: "AutomÃ¡tico 6 marchas",
+        acceleration: "10,5 s (0-100 km/h)",
+        consumption: "13,5 km/l (G) cidade",
+        consumptionValue: 13.5,
+        price: "R$ 124.990",
+        priceValue: 124990,
+        maintenance: "R$ 3.100 / ano",
+        maintenanceValue: 3100
+      },
+      {
+        name: "GTS 250 TSI",
+        year: 2025,
+        engine: "1.4 250 TSI Flex",
+        power: "150 cv",
+        torque: "25,5 kgfm",
+        torqueValue: 25.5,
+        topSpeed: "206 km/h",
+        topSpeedValue: 206,
+        wheelbase: "2.566 mm",
+        wheelbaseValue: 2566,
+        drivetrain: "Dianteira (FWD)",
+        transmission: "AutomÃ¡tico 6 marchas",
+        acceleration: "8,3 s (0-100 km/h)",
+        consumption: "11,6 km/l (G) cidade",
+        consumptionValue: 11.6,
+        price: "R$ 158.590",
+        priceValue: 158590,
+        maintenance: "R$ 4.100 / ano",
+        maintenanceValue: 4100
+      },
+      {
+        name: "Track 1.0 MPI",
+        year: 2026,
+        engine: "1.0 MPI Aspirado Flex",
+        power: "84 cv",
+        torque: "10,3 kgfm",
+        torqueValue: 10.3,
+        topSpeed: "173 km/h",
+        topSpeedValue: 173,
+        wheelbase: "2.566 mm",
+        wheelbaseValue: 2566,
+        drivetrain: "Dianteira (FWD)",
+        transmission: "Manual 5 marchas",
+        acceleration: "13,4 s (0-100 km/h)",
+        consumption: "14,0 km/l (G) cidade",
+        consumptionValue: 14.0,
+        price: "R$ 92.990",
+        priceValue: 92990,
+        maintenance: "R$ 2.500 / ano",
+        maintenanceValue: 2500
+      }
+    ]
   },
   {
     id: 10,
-    brand: "Peugeot",
-    model: "2008",
-    category: "SUV",
-    year: 2026,
-    years: [2020, 2021, 2022, 2023, 2024, 2025, 2026],
-    color: "#334155",
-    engine: "1.0 Turbo 200 Flex",
-    power: "130 cv",
-    torque: "20,4 kgfm",
-    transmission: "CVT 7 marchas",
-    acceleration: "9,3 s (0-100 km/h)",
-    consumption: "11,8 km/l (G) cidade",
-    trunk: "419 litros",
-    price: "R$ 139.990",
-    priceValue: 139990,
-    maintenance: "R$ 3.800 / ano",
-    maintenanceValue: 3800,
+    brand: "Fiat",
+    model: "Argo",
+    shape: "hatch",
+    category: "Hatch",
+    color: "#cbd5e1",
+    image2d: "assets/argo.jpg",
+    trunk: "300 litros",
+    description: "Hatchback compacto urbano com excelente custo de manutenÃ§Ã£o, suspensÃ£o acertada para o piso brasileiro e opÃ§Ã£o de cÃ¢mbio automÃ¡tico CVT.",
     versions: [
-      { name: "Active 1.0 Turbo", engine: "1.0 Turbo 200 Flex", power: "130 cv", price: "R$ 124.990", priceValue: 124990 },
-      { name: "Allure 1.0 Turbo", engine: "1.0 Turbo 200 Flex", power: "130 cv", price: "R$ 132.990", priceValue: 132990 },
-      { name: "GT 1.0 Turbo", engine: "1.0 Turbo 200 Flex", power: "130 cv", price: "R$ 139.990", priceValue: 139990 }
-    ],
-    description: "SUV compacto da Peugeot renovado com motor Turbo 200, teto solar panorâmico e amplo porta-malas (modelos de 2020 a 2026)."
+      {
+        name: "Trekking 1.3 CVT",
+        year: 2026,
+        engine: "1.3 Firefly Flex",
+        power: "107 cv",
+        torque: "13,7 kgfm",
+        torqueValue: 13.7,
+        topSpeed: "174 km/h",
+        topSpeedValue: 174,
+        wheelbase: "2.521 mm",
+        wheelbaseValue: 2521,
+        drivetrain: "Dianteira (FWD)",
+        transmission: "AutomÃ¡tico CVT 7m",
+        acceleration: "11,2 s (0-100 km/h)",
+        consumption: "12,8 km/l (G) cidade",
+        consumptionValue: 12.8,
+        price: "R$ 102.990",
+        priceValue: 102990,
+        maintenance: "R$ 2.600 / ano",
+        maintenanceValue: 2600
+      },
+      {
+        name: "Drive 1.0 Firefly",
+        year: 2026,
+        engine: "1.0 Firefly Flex",
+        power: "75 cv",
+        torque: "10,7 kgfm",
+        torqueValue: 10.7,
+        topSpeed: "162 km/h",
+        topSpeedValue: 162,
+        wheelbase: "2.521 mm",
+        wheelbaseValue: 2521,
+        drivetrain: "Dianteira (FWD)",
+        transmission: "Manual 5 marchas",
+        acceleration: "13,4 s (0-100 km/h)",
+        consumption: "13,6 km/l (G) cidade",
+        consumptionValue: 13.6,
+        price: "R$ 86.990",
+        priceValue: 86990,
+        maintenance: "R$ 2.300 / ano",
+        maintenanceValue: 2300
+      }
+    ]
   },
   {
     id: 11,
-    brand: "Fiat",
-    model: "Argo Trekking",
+    brand: "CitroÃ«n",
+    model: "C3 (Nova GeraÃ§Ã£o)",
+    shape: "suv-hatch",
     category: "Hatch",
-    year: 2026,
-    years: [2021, 2022, 2023, 2024, 2025, 2026],
-    color: "#dc2626",
-    engine: "1.3 Firefly Flex",
-    power: "107 cv",
-    torque: "13,7 kgfm",
-    transmission: "CVT 7 marchas",
-    acceleration: "10,8 s (0-100 km/h)",
-    consumption: "12,8 km/l (G) cidade",
-    trunk: "300 litros",
-    price: "R$ 99.990",
-    priceValue: 99990,
-    maintenance: "R$ 2.900 / ano",
-    maintenanceValue: 2900,
-    image2d: "assets/argo.jpg",
-    description: "Hatch aventureiro com suspensão elevada, ótimo custo de manutenção e robustez para o piso urbano brasileiro."
+    color: "#06b6d4",
+    image2d: "assets/citroen-c3.jpg",
+    trunk: "315 litros",
+    description: "Hatch compacto com atitude de SUV, altura elevada do solo, posiÃ§Ã£o de dirigir mais alta e nova opÃ§Ã£o com motor Turbo 200.",
+    versions: [
+      {
+        name: "You! Turbo 200 CVT",
+        year: 2026,
+        engine: "1.0 Turbo 200 Flex",
+        power: "130 cv",
+        torque: "20,4 kgfm",
+        torqueValue: 20.4,
+        topSpeed: "194 km/h",
+        topSpeedValue: 194,
+        wheelbase: "2.540 mm",
+        wheelbaseValue: 2540,
+        drivetrain: "Dianteira (FWD)",
+        transmission: "AutomÃ¡tico CVT 7m",
+        acceleration: "8,4 s (0-100 km/h)",
+        consumption: "11,8 km/l (G) cidade",
+        consumptionValue: 11.8,
+        price: "R$ 100.990",
+        priceValue: 100990,
+        maintenance: "R$ 2.800 / ano",
+        maintenanceValue: 2800
+      },
+      {
+        name: "Live Pack 1.0",
+        year: 2025,
+        engine: "1.0 Firefly Flex",
+        power: "75 cv",
+        torque: "10,7 kgfm",
+        torqueValue: 10.7,
+        topSpeed: "160 km/h",
+        topSpeedValue: 160,
+        wheelbase: "2.540 mm",
+        wheelbaseValue: 2540,
+        drivetrain: "Dianteira (FWD)",
+        transmission: "Manual 5 marchas",
+        acceleration: "14,1 s (0-100 km/h)",
+        consumption: "13,2 km/l (G) cidade",
+        consumptionValue: 13.2,
+        price: "R$ 83.990",
+        priceValue: 83990,
+        maintenance: "R$ 2.400 / ano",
+        maintenanceValue: 2400
+      }
+    ]
   },
   {
     id: 12,
     brand: "Hyundai",
-    model: "HB20 Platinum",
+    model: "HB20",
+    shape: "hatch",
     category: "Hatch",
-    year: 2026,
-    years: [2020, 2021, 2022, 2023, 2024, 2025, 2026],
-    color: "#94a3b8",
-    engine: "1.0 TGDI Turbo Flex",
-    power: "120 cv",
-    torque: "17,5 kgfm",
-    transmission: "Automático 6 marchas",
-    acceleration: "9,7 s (0-100 km/h)",
-    consumption: "12,4 km/l (G) cidade",
-    trunk: "300 litros",
-    price: "R$ 111.990",
-    priceValue: 111990,
-    maintenance: "R$ 3.100 / ano",
-    maintenanceValue: 3100,
+    color: "#2563eb",
     image2d: "assets/hb20.jpg",
-    description: "Um dos hatches mais populares do Brasil, equipado com motor turbo econômico, pacote de segurança completo e 5 anos de garantia."
+    trunk: "300 litros",
+    description: "Um dos lÃ­deres de vendas no Brasil, destaca-se pelo pacote tecnolÃ³gico, painel digital e motor 1.0 TGDI Ã¡gil e econÃ´mico.",
+    versions: [
+      {
+        name: "Platinum Safety 1.0 TGDI",
+        year: 2026,
+        engine: "1.0 Turbo GDI Flex",
+        power: "120 cv",
+        torque: "17,5 kgfm",
+        torqueValue: 17.5,
+        topSpeed: "190 km/h",
+        topSpeedValue: 190,
+        wheelbase: "2.530 mm",
+        wheelbaseValue: 2530,
+        drivetrain: "Dianteira (FWD)",
+        transmission: "AutomÃ¡tico 6 marchas",
+        acceleration: "10,7 s (0-100 km/h)",
+        consumption: "12,6 km/l (G) cidade",
+        consumptionValue: 12.6,
+        price: "R$ 122.290",
+        priceValue: 122290,
+        maintenance: "R$ 2.950 / ano",
+        maintenanceValue: 2950
+      },
+      {
+        name: "Comfort Plus 1.0",
+        year: 2025,
+        engine: "1.0 Kappa Flex",
+        power: "80 cv",
+        torque: "10,2 kgfm",
+        torqueValue: 10.2,
+        topSpeed: "161 km/h",
+        topSpeedValue: 161,
+        wheelbase: "2.530 mm",
+        wheelbaseValue: 2530,
+        drivetrain: "Dianteira (FWD)",
+        transmission: "Manual 5 marchas",
+        acceleration: "14,5 s (0-100 km/h)",
+        consumption: "13,5 km/l (G) cidade",
+        consumptionValue: 13.5,
+        price: "R$ 90.690",
+        priceValue: 90690,
+        maintenance: "R$ 2.450 / ano",
+        maintenanceValue: 2450
+      }
+    ]
   }
 ];
 
-const paintPalette = ["#dc2626", "#2563eb", "#06b6d4", "#eab308", "#cbd5e1", "#1e293b"];
+const paintPalette = [
+  { hex: "#dc2626", name: "Vermelho" },
+  { hex: "#2563eb", name: "Azul" },
+  { hex: "#06b6d4", name: "Ciano" },
+  { hex: "#eab308", name: "Amarelo" },
+  { hex: "#cbd5e1", name: "Prata" },
+  { hex: "#1e293b", name: "Preto" },
+  { hex: "#f8fafc", name: "Branco" }
+];
 
 const carsGrid = document.getElementById("carsGrid");
 const searchInput = document.getElementById("searchInput");
-const yearFilter = document.getElementById("yearFilter");
 const filterButtons = document.querySelectorAll(".filter-btn");
 const resultsCount = document.getElementById("resultsCount");
 const emptyState = document.getElementById("emptyState");
@@ -645,129 +767,150 @@ const modalBody = document.getElementById("modalBody");
 const closeModalBtn = document.getElementById("closeModalBtn");
 
 let activeCategory = "Todos";
-let activeYear = "Todos";
 let searchTerm = "";
 let activeAnimationId = null;
 
-function getCarSummary(car) {
-  const v = car.versions && car.versions.length > 0 ? car.versions[0] : car;
-  return {
-    engine: v.engine || car.engine || "1.0 Turbo",
-    power: v.power || car.power || "130 cv",
-    price: v.price || car.price || "R$ 120.000",
-    priceValue: v.priceValue || car.priceValue || 120000,
-    maintenance: v.maintenance || car.maintenance || "R$ 3.500 / ano",
-    maintenanceValue: v.maintenanceValue || car.maintenanceValue || 3500,
-    consumption: v.consumption || car.consumption || "12,0 km/l",
-    torque: v.torque || car.torque || "20,0 kgfm",
-    transmission: v.transmission || car.transmission || "Automático",
-    acceleration: v.acceleration || car.acceleration || "9,5 s",
-    trunk: car.trunk || "350 litros"
-  };
-}
+// Armazena a versÃ£o selecionada para cada carro no catÃ¡logo
+const selectedVersionByCar = {};
+cars.forEach((car) => {
+  selectedVersionByCar[car.id] = 0;
+});
 
-function build3DCar(category, hexColor) {
+function build3DCar(car, hexColor) {
   const group = new THREE.Group();
   const bodyMat = new THREE.MeshStandardMaterial({
-    color: new THREE.Color(hexColor || "#3b82f6"),
-    metalness: 0.65,
-    roughness: 0.25
+    color: new THREE.Color(hexColor),
+    metalness: 0.72,
+    roughness: 0.22
   });
   const glassMat = new THREE.MeshStandardMaterial({
     color: 0x0f172a,
     metalness: 0.9,
     roughness: 0.1
   });
+  const trimMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.7 });
   const tireMat = new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.85 });
   const rimMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.85, roughness: 0.2 });
 
-  const isSUV = category === "SUV";
-  const isSport = category === "Esportivo";
-  const isElectric = category === "Elétrico";
-  const isHatch = category === "Hatch";
+  const shape = car.shape || "sedan";
+  const specs = {
+    "suv-mid": { L: 4.15, H: 0.66, W: 1.80, clear: 0.48, cabL: 2.35, cabH: 0.60, cabX: -0.25, wheelR: 0.39, wing: false, rack: true, cladding: true },
+    "suv-coupe": { L: 3.95, H: 0.58, W: 1.75, clear: 0.44, cabL: 2.05, cabH: 0.52, cabX: -0.20, wheelR: 0.36, wing: false, rack: true, cladding: true },
+    "suv-electric": { L: 3.90, H: 0.62, W: 1.78, clear: 0.45, cabL: 2.25, cabH: 0.56, cabX: -0.20, wheelR: 0.37, wing: false, rack: false, cladding: true },
+    "suv-hatch": { L: 3.65, H: 0.58, W: 1.70, clear: 0.42, cabL: 2.05, cabH: 0.54, cabX: -0.25, wheelR: 0.34, wing: false, rack: true, cladding: true },
+    "hatch": { L: 3.60, H: 0.50, W: 1.70, clear: 0.34, cabL: 2.05, cabH: 0.50, cabX: -0.28, wheelR: 0.32, wing: false, rack: false, cladding: false },
+    "electric-hatch": { L: 3.70, H: 0.52, W: 1.74, clear: 0.35, cabL: 2.20, cabH: 0.52, cabX: -0.22, wheelR: 0.33, wing: false, rack: false, cladding: false },
+    "sedan": { L: 4.25, H: 0.48, W: 1.76, clear: 0.33, cabL: 2.05, cabH: 0.48, cabX: -0.10, wheelR: 0.33, wing: false, rack: false, cladding: false },
+    "porsche": { L: 4.10, H: 0.39, W: 1.88, clear: 0.27, cabL: 1.75, cabH: 0.39, cabX: -0.15, wheelR: 0.34, wing: true, rack: false, cladding: false },
+    "muscle": { L: 4.35, H: 0.44, W: 1.88, clear: 0.29, cabL: 1.70, cabH: 0.41, cabX: -0.35, wheelR: 0.35, wing: true, rack: false, cladding: false }
+  }[shape] || { L: 4.0, H: 0.5, W: 1.74, clear: 0.35, cabL: 2.0, cabH: 0.5, cabX: -0.15, wheelR: 0.33, wing: false, rack: false, cladding: false };
 
-  const bodyH = isSUV ? 0.65 : isSport ? 0.42 : 0.5;
-  const bodyL = isElectric || isHatch ? 3.5 : 4.0;
-  const bodyW = isSport ? 1.85 : 1.72;
-  const clearance = isSUV ? 0.48 : isSport ? 0.3 : 0.36;
-
-  const chassis = new THREE.Mesh(new THREE.BoxGeometry(bodyL, bodyH, bodyW), bodyMat);
-  chassis.position.y = clearance + bodyH / 2;
+  // Chassi principal
+  const chassis = new THREE.Mesh(new THREE.BoxGeometry(specs.L, specs.H, specs.W), bodyMat);
+  chassis.position.y = specs.clear + specs.H / 2;
   group.add(chassis);
 
-  const cabinL = isSport ? 1.7 : isSUV ? 2.2 : 2.0;
-  const cabinH = isSUV ? 0.58 : isSport ? 0.4 : 0.5;
-  const cabin = new THREE.Mesh(new THREE.BoxGeometry(cabinL, cabinH, bodyW - 0.18), glassMat);
-  cabin.position.set(isSport ? -0.2 : -0.1, clearance + bodyH + cabinH / 2 - 0.04, 0);
+  // Moldura inferior (para SUVs e aventureiros)
+  if (specs.cladding) {
+    const skirt = new THREE.Mesh(new THREE.BoxGeometry(specs.L + 0.04, 0.12, specs.W + 0.04), trimMat);
+    skirt.position.y = specs.clear + 0.06;
+    group.add(skirt);
+  }
+
+  // Cabine
+  const cabin = new THREE.Mesh(new THREE.BoxGeometry(specs.cabL, specs.cabH, specs.W - 0.18), glassMat);
+  cabin.position.set(specs.cabX, specs.clear + specs.H + specs.cabH / 2 - 0.04, 0);
   group.add(cabin);
 
-  if (isSport) {
-    const wing = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.06, bodyW - 0.1), bodyMat);
-    wing.position.set(-bodyL / 2 + 0.18, clearance + bodyH + 0.18, 0);
+  // Teto pintado na cor da carroceria
+  const roof = new THREE.Mesh(new THREE.BoxGeometry(specs.cabL - 0.12, 0.05, specs.W - 0.2), bodyMat);
+  roof.position.set(specs.cabX, specs.clear + specs.H + specs.cabH - 0.02, 0);
+  group.add(roof);
+
+  // Rack de teto para SUVs
+  if (specs.rack) {
+    [-specs.W / 2 + 0.22, specs.W / 2 - 0.22].forEach((zPos) => {
+      const rail = new THREE.Mesh(new THREE.BoxGeometry(specs.cabL - 0.3, 0.05, 0.05), rimMat);
+      rail.position.set(specs.cabX, specs.clear + specs.H + specs.cabH + 0.03, zPos);
+      group.add(rail);
+    });
+  }
+
+  // AerofÃ³lio para esportivos
+  if (specs.wing) {
+    const wing = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.06, specs.W - 0.08), bodyMat);
+    wing.position.set(-specs.L / 2 + 0.18, specs.clear + specs.H + 0.18, 0);
     group.add(wing);
   }
 
-  const lightGeo = new THREE.BoxGeometry(0.06, 0.14, 0.34);
+  // Grade frontal
+  const grille = new THREE.Mesh(new THREE.BoxGeometry(0.05, specs.H * 0.45, specs.W * 0.52), trimMat);
+  grille.position.set(specs.L / 2 + 0.01, specs.clear + specs.H * 0.42, 0);
+  group.add(grille);
+
+  // FarÃ³is dianteiros e lanternas traseiras
+  const lightGeo = new THREE.BoxGeometry(0.06, 0.13, 0.32);
   const headMat = new THREE.MeshBasicMaterial({ color: 0xfef08a });
   const tailMat = new THREE.MeshBasicMaterial({ color: 0xef4444 });
-  [-bodyW / 2 + 0.28, bodyW / 2 - 0.28].forEach((zPos) => {
+  [-specs.W / 2 + 0.26, specs.W / 2 - 0.26].forEach((zPos) => {
     const head = new THREE.Mesh(lightGeo, headMat);
-    head.position.set(bodyL / 2 + 0.01, clearance + bodyH * 0.55, zPos);
+    head.position.set(specs.L / 2 + 0.01, specs.clear + specs.H * 0.58, zPos);
     group.add(head);
 
     const tail = new THREE.Mesh(lightGeo, tailMat);
-    tail.position.set(-bodyL / 2 - 0.01, clearance + bodyH * 0.55, zPos);
+    tail.position.set(-specs.L / 2 - 0.01, specs.clear + specs.H * 0.58, zPos);
     group.add(tail);
   });
 
-  const wheelR = isSUV ? 0.38 : 0.33;
+  // Rodas
   const wheelPositions = [
-    [bodyL * 0.32, wheelR, bodyW / 2 + 0.02],
-    [bodyL * 0.32, wheelR, -bodyW / 2 - 0.02],
-    [-bodyL * 0.32, wheelR, bodyW / 2 + 0.02],
-    [-bodyL * 0.32, wheelR, -bodyW / 2 - 0.02]
+    [specs.L * 0.32, specs.wheelR, specs.W / 2 + 0.02],
+    [specs.L * 0.32, specs.wheelR, -specs.W / 2 - 0.02],
+    [-specs.L * 0.32, specs.wheelR, specs.W / 2 + 0.02],
+    [-specs.L * 0.32, specs.wheelR, -specs.W / 2 - 0.02]
   ];
 
   wheelPositions.forEach(([x, y, z]) => {
-    const tire = new THREE.Mesh(new THREE.CylinderGeometry(wheelR, wheelR, 0.24, 24), tireMat);
+    const tire = new THREE.Mesh(new THREE.CylinderGeometry(specs.wheelR, specs.wheelR, 0.24, 24), tireMat);
     tire.rotation.x = Math.PI / 2;
     tire.position.set(x, y, z);
     group.add(tire);
 
-    const rim = new THREE.Mesh(new THREE.CylinderGeometry(wheelR * 0.58, wheelR * 0.58, 0.25, 16), rimMat);
+    const rim = new THREE.Mesh(new THREE.CylinderGeometry(specs.wheelR * 0.6, specs.wheelR * 0.6, 0.25, 16), rimMat);
     rim.rotation.x = Math.PI / 2;
     rim.position.set(x, y, z);
     group.add(rim);
   });
 
+  // Interior detalhado (painel, volante, tela multimÃ­dia, console e bancos)
   const dashMat = new THREE.MeshStandardMaterial({ color: 0x1f2937, roughness: 0.7 });
-  const dash = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.28, bodyW - 0.24), dashMat);
-  dash.position.set(0.55, clearance + bodyH + 0.08, 0);
+  const dash = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.28, specs.W - 0.24), dashMat);
+  dash.position.set(specs.cabX + 0.62, specs.clear + specs.H + 0.08, 0);
   group.add(dash);
 
   const screen = new THREE.Mesh(
-    new THREE.BoxGeometry(0.04, 0.18, 0.28),
+    new THREE.BoxGeometry(0.04, 0.18, 0.30),
     new THREE.MeshBasicMaterial({ color: 0x38bdf8 })
   );
-  screen.position.set(0.32, clearance + bodyH + 0.16, 0);
+  screen.position.set(specs.cabX + 0.40, specs.clear + specs.H + 0.17, 0);
   group.add(screen);
 
-  const wheel = new THREE.Mesh(
+  const steeringWheel = new THREE.Mesh(
     new THREE.TorusGeometry(0.14, 0.025, 10, 24),
     new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.5 })
   );
-  wheel.rotation.y = Math.PI / 2;
-  wheel.position.set(0.28, clearance + bodyH + 0.16, -0.36);
-  group.add(wheel);
+  steeringWheel.rotation.y = Math.PI / 2;
+  steeringWheel.position.set(specs.cabX + 0.36, specs.clear + specs.H + 0.16, -0.36);
+  group.add(steeringWheel);
 
   const seatMat = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.8 });
   [-0.36, 0.36].forEach((zPos) => {
-    const seat = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.45, 0.42), seatMat);
-    seat.position.set(-0.35, clearance + bodyH + 0.12, zPos);
+    const seat = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.46, 0.42), seatMat);
+    seat.position.set(specs.cabX - 0.22, specs.clear + specs.H + 0.12, zPos);
     group.add(seat);
   });
 
-  return { group, bodyMat, cabin, clearance, bodyH };
+  return { group, bodyMat, cabin, roof, clearance: specs.clear, bodyH: specs.H, cabX: specs.cabX };
 }
 
 function renderCardThumbnail(car) {
@@ -787,7 +930,7 @@ function renderCardThumbnail(car) {
   dir.position.set(5, 8, 5);
   scene.add(dir);
 
-  const { group } = build3DCar(car.category, car.color);
+  const { group } = build3DCar(car, car.color);
   scene.add(group);
   renderer.render(scene, camera);
   const dataUrl = renderer.domElement.toDataURL();
@@ -803,12 +946,10 @@ cars.forEach((car) => {
 function renderCars() {
   const filtered = cars.filter((car) => {
     const matchesCategory = activeCategory === "Todos" || car.category === activeCategory;
-    const carYears = car.years || [car.year];
-    const matchesYear = activeYear === "Todos" || carYears.includes(Number(activeYear));
-    const summary = getCarSummary(car);
-    const text = `${car.brand} ${car.model} ${summary.engine} ${car.category}`.toLowerCase();
+    const versionsText = car.versions.map((v) => `${v.name} ${v.year} ${v.engine}`).join(" ");
+    const text = `${car.brand} ${car.model} ${car.category} ${versionsText}`.toLowerCase();
     const matchesSearch = text.includes(searchTerm.trim().toLowerCase());
-    return matchesCategory && matchesYear && matchesSearch;
+    return matchesCategory && matchesSearch;
   });
 
   resultsCount.textContent = `${filtered.length} ${filtered.length === 1 ? "modelo encontrado" : "modelos encontrados"}`;
@@ -822,12 +963,14 @@ function renderCars() {
   emptyState.classList.add("hidden");
   carsGrid.innerHTML = filtered
     .map((car) => {
-      const s = getCarSummary(car);
-      const displayYear = activeYear !== "Todos" ? activeYear : car.year;
+      const vIdx = selectedVersionByCar[car.id] || 0;
+      const currentVer = car.versions[vIdx] || car.versions[0];
+      const fallbackImg = thumbnails[car.id] || "";
+
       return `
       <article class="car-card" data-id="${car.id}" tabindex="0" role="button" aria-label="Ver detalhes de ${car.brand} ${car.model}">
         <div class="car-image-wrap">
-          <img src="${car.image2d || thumbnails[car.id]}" alt="${car.brand} ${car.model}" />
+          <img src="${car.image2d || fallbackImg}" onerror="this.onerror=null;this.src='${fallbackImg}'" alt="${car.brand} ${car.model}" />
           <span class="category-badge badge-${car.category}">${car.category}</span>
         </div>
         <div class="car-body">
@@ -836,20 +979,32 @@ function renderCars() {
               <div class="car-brand">${car.brand}</div>
               <h2 class="car-title">${car.model}</h2>
             </div>
-            <span class="car-year">${displayYear}</span>
+            <span class="car-year">${currentVer.year}</span>
           </div>
+
+          <div class="card-version-selector" style="margin: 8px 0;">
+            <select class="card-version-select" data-car-id="${car.id}" aria-label="Selecionar ano e versÃ£o de ${car.brand} ${car.model}" style="width:100%;padding:6px 8px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#f8fafc;font-size:0.82rem;">
+              ${car.versions
+          .map(
+            (v, idx) =>
+              `<option value="${idx}" ${idx === vIdx ? "selected" : ""}>${v.year} â€¢ ${v.name}</option>`
+          )
+          .join("")}
+            </select>
+          </div>
+
           <div class="car-specs">
             <div class="spec-item">
               <span>Motor</span>
-              <strong>${s.engine}</strong>
+              <strong>${currentVer.engine}</strong>
             </div>
             <div class="spec-item">
-              <span>Potência</span>
-              <strong>${s.power}</strong>
+              <span>PotÃªncia / Torque</span>
+              <strong>${currentVer.power} â€¢ ${currentVer.torque}</strong>
             </div>
           </div>
           <div class="car-footer">
-            <span class="car-price">${s.price}</span>
+            <span class="car-price">${currentVer.price}</span>
             <button class="btn-details" type="button">Ver em 3D</button>
           </div>
         </div>
@@ -879,7 +1034,7 @@ function startInteractive3D(container, car) {
   keyLight.position.set(5, 8, 5);
   scene.add(keyLight);
 
-  const { group, bodyMat, cabin, clearance, bodyH } = build3DCar(car.category, car.color);
+  const { group, bodyMat, cabin, roof, clearance, bodyH, cabX } = build3DCar(car, car.color);
   scene.add(group);
 
   let isInterior = false;
@@ -892,11 +1047,13 @@ function startInteractive3D(container, car) {
       btn.classList.add("active");
       isInterior = btn.dataset.view === "interior";
       cabin.visible = !isInterior;
+      roof.visible = !isInterior;
       if (isInterior) {
         group.rotation.y = 0;
-        camera.position.set(-0.25, clearance + bodyH + 0.28, -0.36);
-        camera.lookAt(1.2, clearance + bodyH + 0.12, 0);
+        camera.position.set(cabX - 0.15, clearance + bodyH + 0.28, -0.36);
+        camera.lookAt(cabX + 1.2, clearance + bodyH + 0.12, 0);
       } else {
+        camera.rotation.set(0, 0, 0);
         camera.position.set(4.5, 2.2, 4.5);
         camera.lookAt(0, 0.55, 0);
       }
@@ -937,15 +1094,33 @@ function startInteractive3D(container, car) {
   animate();
 }
 
+function updateModalSpecs(car, versionIndex) {
+  const ver = car.versions[versionIndex] || car.versions[0];
+  document.getElementById("modalHeaderMeta").textContent = `${car.brand} â€¢ ${car.category} â€¢ ${ver.year}`;
+  document.getElementById("modalTitle").textContent = `${car.model} ${ver.name}`;
+  document.getElementById("modalPrice").textContent = ver.price;
+  document.getElementById("modalSpecsGrid").innerHTML = `
+    <div class="modal-spec-box"><span>Motor</span><strong>${ver.engine}</strong></div>
+    <div class="modal-spec-box"><span>PotÃªncia</span><strong>${ver.power}</strong></div>
+    <div class="modal-spec-box"><span>Torque</span><strong>${ver.torque}</strong></div>
+    <div class="modal-spec-box"><span>Velocidade Final</span><strong>${ver.topSpeed}</strong></div>
+    <div class="modal-spec-box"><span>0 a 100 km/h</span><strong>${ver.acceleration}</strong></div>
+    <div class="modal-spec-box"><span>Consumo / Autonomia</span><strong>${ver.consumption}</strong></div>
+    <div class="modal-spec-box"><span>Entre-eixos</span><strong>${ver.wheelbase}</strong></div>
+    <div class="modal-spec-box"><span>TraÃ§Ã£o</span><strong>${ver.drivetrain}</strong></div>
+    <div class="modal-spec-box"><span>CÃ¢mbio</span><strong>${ver.transmission}</strong></div>
+    <div class="modal-spec-box"><span>Porta-malas</span><strong>${car.trunk}</strong></div>
+    <div class="modal-spec-box"><span>ManutenÃ§Ã£o est.</span><strong>${ver.maintenance}</strong></div>
+  `;
+}
+
 function openModal(carId) {
   const car = cars.find((c) => c.id === Number(carId));
   if (!car) return;
 
   if (activeAnimationId) cancelAnimationFrame(activeAnimationId);
-
-  const carYears = car.years || [car.year];
-  const versions = car.versions && car.versions.length > 0 ? car.versions : [getCarSummary(car)];
-  const initial = versions[0];
+  const vIdx = selectedVersionByCar[car.id] || 0;
+  const ver = car.versions[vIdx] || car.versions[0];
 
   modalBody.innerHTML = `
     <div id="modal3DViewer" class="modal-viewer-wrap">
@@ -959,56 +1134,44 @@ function openModal(carId) {
       <div class="color-picker-bar">
         <span>Cor da pintura:</span>
         ${paintPalette
-          .map(
-            (hex) =>
-              `<button class="color-dot ${hex === car.color ? "active" : ""}" style="background:${hex}" data-color="${hex}" aria-label="Cor ${hex}"></button>`
-          )
-          .join("")}
+      .map(
+        (p) =>
+          `<button class="color-dot ${p.hex === car.color ? "active" : ""}" style="background:${p.hex}" data-color="${p.hex}" title="${p.name}" aria-label="Cor ${p.name}"></button>`
+      )
+      .join("")}
       </div>
-      <div class="modal-selectors">
-        <div class="select-group">
-          <label for="modalYearSelect">Ano</label>
-          <select id="modalYearSelect">
-            ${carYears
-              .slice()
-              .reverse()
-              .map((y) => `<option value="${y}">${y}</option>`)
-              .join("")}
-          </select>
-        </div>
-        <div class="select-group">
-          <label for="modalVersionSelect">Versão</label>
-          <select id="modalVersionSelect">
-            ${versions.map((v, idx) => `<option value="${idx}">${v.name || "Única"}</option>`).join("")}
-          </select>
-        </div>
+
+      <div style="margin: 12px 0;">
+        <label for="modalVersionSelect" style="display:block;font-size:0.85rem;margin-bottom:4px;color:#94a3b8;">Ano e VersÃ£o:</label>
+        <select id="modalVersionSelect" style="width:100%;padding:8px 10px;border-radius:8px;border:1px solid #334155;background:#0f172a;color:#f8fafc;font-size:0.95rem;">
+          ${car.versions
+      .map(
+        (v, idx) =>
+          `<option value="${idx}" ${idx === vIdx ? "selected" : ""}>${v.year} â€” ${v.name} (${v.price})</option>`
+      )
+      .join("")}
+        </select>
       </div>
+
       <div class="modal-top">
         <div>
-          <div class="car-brand">${car.brand} • ${car.category}</div>
-          <h2 id="modalTitle" class="car-title" style="font-size: 1.5rem;">${car.model}</h2>
+          <div id="modalHeaderMeta" class="car-brand">${car.brand} â€¢ ${car.category} â€¢ ${ver.year}</div>
+          <h2 id="modalTitle" class="car-title" style="font-size: 1.5rem;">${car.model} ${ver.name}</h2>
         </div>
-        <div id="modalPrice" class="car-price" style="font-size: 1.35rem;">${initial.price || car.price}</div>
+        <div id="modalPrice" class="car-price" style="font-size: 1.35rem;">${ver.price}</div>
       </div>
-      <p class="modal-desc">${car.description || ""}</p>
-      <div class="modal-specs-grid">
-        <div class="modal-spec-box"><span>Motor</span><strong id="specEngine">${initial.engine || car.engine}</strong></div>
-        <div class="modal-spec-box"><span>Potência</span><strong id="specPower">${initial.power || car.power}</strong></div>
-        <div class="modal-spec-box"><span>Torque</span><strong>${initial.torque || car.torque || "20,0 kgfm"}</strong></div>
-        <div class="modal-spec-box"><span>Câmbio</span><strong>${initial.transmission || car.transmission || "Automático"}</strong></div>
-        <div class="modal-spec-box"><span>0 a 100 km/h</span><strong>${initial.acceleration || car.acceleration || "9,5 s"}</strong></div>
-        <div class="modal-spec-box"><span>Consumo / Autonomia</span><strong>${initial.consumption || car.consumption || "12,0 km/l"}</strong></div>
-        <div class="modal-spec-box"><span>Porta-malas</span><strong>${car.trunk || "350 litros"}</strong></div>
-      </div>
+      <p class="modal-desc">${car.description}</p>
+      <div id="modalSpecsGrid" class="modal-specs-grid"></div>
     </div>
   `;
 
-  const versionSelect = document.getElementById("modalVersionSelect");
-  versionSelect.addEventListener("change", () => {
-    const v = versions[Number(versionSelect.value)] || initial;
-    document.getElementById("modalPrice").textContent = v.price || car.price;
-    document.getElementById("specEngine").textContent = v.engine || car.engine;
-    document.getElementById("specPower").textContent = v.power || car.power;
+  updateModalSpecs(car, vIdx);
+
+  document.getElementById("modalVersionSelect").addEventListener("change", (e) => {
+    const newIdx = Number(e.target.value);
+    selectedVersionByCar[car.id] = newIdx;
+    updateModalSpecs(car, newIdx);
+    renderCars();
   });
 
   carModal.classList.remove("hidden");
@@ -1022,13 +1185,9 @@ function closeModal() {
   document.body.style.overflow = "";
 }
 
+// --- Eventos de Busca e Filtro ---
 searchInput.addEventListener("input", (e) => {
   searchTerm = e.target.value;
-  renderCars();
-});
-
-yearFilter.addEventListener("change", (e) => {
-  activeYear = e.target.value;
   renderCars();
 });
 
@@ -1043,20 +1202,29 @@ filterButtons.forEach((btn) => {
 
 clearFiltersBtn.addEventListener("click", () => {
   activeCategory = "Todos";
-  activeYear = "Todos";
   searchTerm = "";
   searchInput.value = "";
-  yearFilter.value = "Todos";
   filterButtons.forEach((b) => b.classList.toggle("active", b.dataset.category === "Todos"));
   renderCars();
 });
 
+// --- Eventos dos Cards e Modal ---
+carsGrid.addEventListener("change", (e) => {
+  if (e.target.classList.contains("card-version-select")) {
+    const carId = Number(e.target.dataset.carId);
+    selectedVersionByCar[carId] = Number(e.target.value);
+    renderCars();
+  }
+});
+
 carsGrid.addEventListener("click", (e) => {
+  if (e.target.closest(".card-version-select")) return;
   const card = e.target.closest(".car-card");
   if (card) openModal(card.dataset.id);
 });
 
 carsGrid.addEventListener("keydown", (e) => {
+  if (e.target.closest(".card-version-select")) return;
   if (e.key === "Enter" || e.key === " ") {
     const card = e.target.closest(".car-card");
     if (card) {
@@ -1074,14 +1242,11 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && !carModal.classList.contains("hidden")) closeModal();
 });
 
-renderCars();
-
-// --- Abas, Comparativo e Consultor IA ---
+// --- Comparativo e Abas ---
 const tabButtons = document.querySelectorAll(".tab-btn");
 const catalogSection = document.getElementById("catalogSection");
 const catalogControls = document.getElementById("catalogControls");
 const compareSection = document.getElementById("compareSection");
-const aiSection = document.getElementById("aiSection");
 const compareCarA = document.getElementById("compareCarA");
 const compareCarB = document.getElementById("compareCarB");
 const verdictBox = document.getElementById("verdictBox");
@@ -1096,69 +1261,135 @@ tabButtons.forEach((btn) => {
     btn.classList.add("active");
     btn.setAttribute("aria-selected", "true");
 
-    const tab = btn.dataset.tab;
-    catalogSection.classList.toggle("hidden", tab !== "catalog");
-    catalogControls.classList.toggle("hidden", tab !== "catalog");
-    compareSection.classList.toggle("hidden", tab !== "compare");
-    aiSection.classList.toggle("hidden", tab !== "ai");
+    const isCompare = btn.dataset.tab === "compare";
+    catalogSection.classList.toggle("hidden", isCompare);
+    catalogControls.classList.toggle("hidden", isCompare);
+    compareSection.classList.toggle("hidden", !isCompare);
   });
 });
 
 function initCompare() {
   const options = cars
-    .map((c) => `<option value="${c.id}">${c.brand} ${c.model} (${c.category})</option>`)
+    .flatMap((c) =>
+      c.versions.map(
+        (v, vIdx) =>
+          `<option value="${c.id}:${vIdx}">${c.brand} ${c.model} ${v.name} (${v.year})</option>`
+      )
+    )
     .join("");
   compareCarA.innerHTML = options;
   compareCarB.innerHTML = options;
-  compareCarA.value = String(cars[0].id);
-  compareCarB.value = String(cars[cars.length - 1].id);
+  compareCarA.value = "1:0";
+  compareCarB.value = "3:0";
   renderCompare();
 }
 
+function getCarAndVersion(compositeValue) {
+  const [carIdStr, verIdxStr] = compositeValue.split(":");
+  const car = cars.find((c) => c.id === Number(carIdStr));
+  if (!car) return null;
+  const ver = car.versions[Number(verIdxStr)] || car.versions[0];
+  return { car, ver };
+}
+
 function renderCompare() {
-  const carA = cars.find((c) => c.id === Number(compareCarA.value));
-  const carB = cars.find((c) => c.id === Number(compareCarB.value));
-  if (!carA || !carB) return;
+  const itemA = getCarAndVersion(compareCarA.value);
+  const itemB = getCarAndVersion(compareCarB.value);
+  if (!itemA || !itemB) return;
 
-  const sA = getCarSummary(carA);
-  const sB = getCarSummary(carB);
+  const { car: carA, ver: verA } = itemA;
+  const { car: carB, ver: verB } = itemB;
 
-  const priceWinnerA = sA.priceValue < sB.priceValue;
-  const priceWinnerB = sB.priceValue < sA.priceValue;
-  const maintWinnerA = sA.maintenanceValue < sB.maintenanceValue;
-  const maintWinnerB = sB.maintenanceValue < sA.maintenanceValue;
+  const priceWinnerA = verA.priceValue < verB.priceValue;
+  const priceWinnerB = verB.priceValue < verA.priceValue;
+  const maintWinnerA = verA.maintenanceValue < verB.maintenanceValue;
+  const maintWinnerB = verB.maintenanceValue < verA.maintenanceValue;
+  const consWinnerA = verA.consumptionValue > verB.consumptionValue;
+  const consWinnerB = verB.consumptionValue > verA.consumptionValue;
+  const speedWinnerA = verA.topSpeedValue > verB.topSpeedValue;
+  const speedWinnerB = verB.topSpeedValue > verA.topSpeedValue;
+  const torqueWinnerA = verA.torqueValue > verB.torqueValue;
+  const torqueWinnerB = verB.torqueValue > verA.torqueValue;
+  const wbWinnerA = verA.wheelbaseValue > verB.wheelbaseValue;
+  const wbWinnerB = verB.wheelbaseValue > verA.wheelbaseValue;
 
-  const totalA = sA.priceValue + sA.maintenanceValue * 3;
-  const totalB = sB.priceValue + sB.maintenanceValue * 3;
+  const totalA = verA.priceValue + verA.maintenanceValue * 3;
+  const totalB = verB.priceValue + verB.maintenanceValue * 3;
+
+  const nameA = `${carA.brand} ${carA.model} ${verA.name} (${verA.year})`;
+  const nameB = `${carB.brand} ${carB.model} ${verB.name} (${verB.year})`;
 
   let verdictText = "";
-  if (carA.id === carB.id) {
-    verdictText = "Selecione dois modelos diferentes para ver o veredito de custo-benefício.";
+  if (compareCarA.value === compareCarB.value) {
+    verdictText = "Selecione dois modelos ou versÃµes diferentes para ver o veredito de custo-benefÃ­cio.";
   } else if (totalA < totalB) {
     const diff = (totalB - totalA).toLocaleString("pt-BR");
-    verdictText = `<strong>${carA.brand} ${carA.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carB.brand} ${carB.model}.`;
+    verdictText = `<strong>${nameA}</strong> vale mais a pena no custo-benefÃ­cio! Considerando compra + 3 anos de manutenÃ§Ã£o, vocÃª economiza cerca de <strong>R$ ${diff}</strong> em relaÃ§Ã£o ao ${nameB}.`;
   } else {
     const diff = (totalA - totalB).toLocaleString("pt-BR");
-    verdictText = `<strong>${carB.brand} ${carB.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carA.brand} ${carA.model}.`;
+    verdictText = `<strong>${nameB}</strong> vale mais a pena no custo-benefÃ­cio! Considerando compra + 3 anos de manutenÃ§Ã£o, vocÃª economiza cerca de <strong>R$ ${diff}</strong> em relaÃ§Ã£o ao ${nameA}.`;
   }
 
-  verdictBox.innerHTML = `<h3>Veredito Custo-Benefício</h3><p>${verdictText}</p>`;
+  verdictBox.innerHTML = `
+    <h3>Veredito Custo-BenefÃ­cio</h3>
+    <p>${verdictText}</p>
+  `;
 
   compareTableWrap.innerHTML = `
     <table class="compare-table">
       <thead>
         <tr>
-          <th>Especificação</th>
-          <th>${carA.brand} ${carA.model}</th>
-          <th>${carB.brand} ${carB.model}</th>
+          <th>EspecificaÃ§Ã£o</th>
+          <th>${nameA}</th>
+          <th>${nameB}</th>
         </tr>
       </thead>
       <tbody>
-        <tr><td>Preço estimado</td><td class="${priceWinnerA ? "winner" : ""}">${sA.price}</td><td class="${priceWinnerB ? "winner" : ""}">${sB.price}</td></tr>
-        <tr><td>Manutenção anual est.</td><td class="${maintWinnerA ? "winner" : ""}">${sA.maintenance}</td><td class="${maintWinnerB ? "winner" : ""}">${sB.maintenance}</td></tr>
-        <tr><td>Motor</td><td>${sA.engine}</td><td>${sB.engine}</td></tr>
-        <tr><td>Potência</td><td>${sA.power}</td><td>${sB.power}</td></tr>
-        <tr><td>Consumo / Autonomia</td><td>${sA.consumption}</td><td>${sB.consumption}</td></tr>
+        <tr>
+          <td>PreÃ§o estimado</td>
+          <td class="${priceWinnerA ? "winner" : ""}">${verA.price}</td>
+          <td class="${priceWinnerB ? "winner" : ""}">${verB.price}</td>
+        </tr>
+        <tr>
+          <td>ManutenÃ§Ã£o anual est.</td>
+          <td class="${maintWinnerA ? "winner" : ""}">${verA.maintenance}</td>
+          <td class="${maintWinnerB ? "winner" : ""}">${verB.maintenance}</td>
+        </tr>
+        <tr>
+          <td>Motor</td>
+          <td>${verA.engine}</td>
+          <td>${verB.engine}</td>
+        </tr>
+        <tr>
+          <td>PotÃªncia</td>
+          <td>${verA.power}</td>
+          <td>${verB.power}</td>
+        </tr>
+        <tr>
+          <td>Torque</td>
+          <td class="${torqueWinnerA ? "winner" : ""}">${verA.torque}</td>
+          <td class="${torqueWinnerB ? "winner" : ""}">${verB.torque}</td>
+        </tr>
+        <tr>
+          <td>Velocidade Final</td>
+          <td class="${speedWinnerA ? "winner" : ""}">${verA.topSpeed}</td>
+          <td class="${speedWinnerB ? "winner" : ""}">${verB.topSpeed}</td>
+        </tr>
+        <tr>
+          <td>Consumo / Autonomia</td>
+          <td class="${consWinnerA ? "winner" : ""}">${verA.consumption}</td>
+          <td class="${consWinnerB ? "winner" : ""}">${verB.consumption}</td>
+        </tr>
+        <tr>
+          <td>Entre-eixos</td>
+          <td class="${wbWinnerA ? "winner" : ""}">${verA.wheelbase}</td>
+          <td class="${wbWinnerB ? "winner" : ""}">${verB.wheelbase}</td>
+        </tr>
+        <tr>
+          <td>TraÃ§Ã£o</td>
+          <td>${verA.drivetrain}</td>
+          <td>${verB.drivetrain}</td>
+        </tr>
       </tbody>
     </table>
   `;
@@ -1166,768 +1397,8 @@ function renderCompare() {
 
 compareCarA.addEventListener("change", renderCompare);
 compareCarB.addEventListener("change", renderCompare);
-initCompare();
 
-// --- Consultor IA ---
-const aiRecommendBtn = document.getElementById("aiRecommendBtn");
-const aiResults = document.getElementById("aiResults");
-
-aiRecommendBtn.addEventListener("click", () => {
-  const budget = Number(document.getElementById("aiBudget").value);
-  const enginePref = document.getElementById("aiEngine").value;
-  const purpose = document.getElementById("aiPurpose").value;
-  const catPref = document.getElementById("aiCategory").value;
-
-  const scored = cars.map((car) => {
-    const s = getCarSummary(car);
-    let score = 0;
-    const reasons = [];
-
-    if (s.priceValue <= budget) {
-      score += 40;
-      reasons.push("dentro do seu orçamento");
-    }
-    if (catPref === "Qualquer" || car.category === catPref) {
-      score += 30;
-      if (catPref !== "Qualquer") reasons.push(`categoria ${car.category}`);
-    }
-    if (enginePref === "Qualquer" || s.engine.toLowerCase().includes(enginePref.toLowerCase())) {
-      score += 20;
-      if (enginePref !== "Qualquer") reasons.push(`motorização ${enginePref}`);
-    }
-    if (purpose === "economia" && s.maintenanceValue <= 3600) {
-      score += 15;
-      reasons.push("baixa manutenção anual");
-    } else if (purpose === "familia" && (car.category === "SUV" || car.category === "Sedan")) {
-      score += 15;
-      reasons.push("bom espaço para família e viagens");
-    } else if (purpose === "esporte" && (car.category === "Esportivo" || parseInt(s.power, 10) >= 180)) {
-      score += 15;
-      reasons.push("alta potência e desempenho");
-    } else if (purpose === "cidade" && (car.category === "Hatch" || car.category === "Elétrico")) {
-      score += 15;
-      reasons.push("ágil para o trânsito urbano");
-    }
-
-    return { car, summary: s, score, reasons };
-  });
-
-  scored.sort((a, b) => b.score - a.score);
-  const top3 = scored.slice(0, 3);
-
-  aiResults.innerHTML = top3
-    .map(
-      ({ car, summary, score, reasons }) => `
-      <div class="ai-rec-card">
-        <span class="ai-match-badge">${Math.min(score, 100)}% compatível</span>
-        <h3>${car.brand} ${car.model} (${car.category})</h3>
-        <p style="color:var(--text-muted);font-size:0.88rem;">
-          ${reasons.length > 0 ? "Destaque: " + reasons.join(", ") + "." : "Boa opção geral do catálogo."}
-        </p>
-        <div style="font-weight:700;color:#60a5fa;">${summary.price} • ${summary.engine} (${summary.power})</div>
-        <button class="btn-details" type="button" onclick="openModal(${car.id})">Ver em 3D</button>
-      </div>
-    `
-    )
-    .join("");
-});
-
-  {
-    id: 9,
-    brand: "Peugeot",
-    model: "208",
-    category: "Hatch",
-    year: 2026,
-    years: [2020, 2021, 2022, 2023, 2024, 2025, 2026],
-    color: "#64748b",
-    engine: "1.0 Turbo 200 Flex",
-    power: "130 cv",
-    torque: "20,4 kgfm",
-    transmission: "CVT 7 marchas",
-    acceleration: "9,0 s (0-100 km/h)",
-    consumption: "12,5 km/l (G) cidade",
-    trunk: "265 litros",
-    price: "R$ 114.990",
-    priceValue: 114990,
-    maintenance: "R$ 3.400 / ano",
-    maintenanceValue: 3400,
-    image2d: "assets/peugeot-208.jpg",
-    versions: [
-      { name: "Active 1.0 Firefly", engine: "1.0 Aspirado Flex", power: "75 cv", price: "R$ 89.990", priceValue: 89990 },
-      { name: "Allure 1.0 Turbo", engine: "1.0 Turbo 200 Flex", power: "130 cv", price: "R$ 104.990", priceValue: 104990 },
-      { name: "GT 1.0 Turbo", engine: "1.0 Turbo 200 Flex", power: "130 cv", price: "R$ 114.990", priceValue: 114990 }
-    ],
-    description: "Hatch compacto com design europeu marcante, i-Cockpit 3D e ótimo desempenho nas versões Turbo 200 (disponível de 2020 a 2026)."
-  },
-  {
-    id: 10,
-    brand: "Peugeot",
-    model: "2008",
-    category: "SUV",
-    year: 2026,
-    years: [2020, 2021, 2022, 2023, 2024, 2025, 2026],
-    color: "#334155",
-    engine: "1.0 Turbo 200 Flex",
-    power: "130 cv",
-    torque: "20,4 kgfm",
-    transmission: "CVT 7 marchas",
-    acceleration: "9,3 s (0-100 km/h)",
-    consumption: "11,8 km/l (G) cidade",
-    trunk: "419 litros",
-    price: "R$ 139.990",
-    priceValue: 139990,
-    maintenance: "R$ 3.800 / ano",
-    maintenanceValue: 3800,
-    versions: [
-      { name: "Active 1.0 Turbo", engine: "1.0 Turbo 200 Flex", power: "130 cv", price: "R$ 124.990", priceValue: 124990 },
-      { name: "Allure 1.0 Turbo", engine: "1.0 Turbo 200 Flex", power: "130 cv", price: "R$ 132.990", priceValue: 132990 },
-      { name: "GT 1.0 Turbo", engine: "1.0 Turbo 200 Flex", power: "130 cv", price: "R$ 139.990", priceValue: 139990 }
-    ],
-    description: "SUV compacto da Peugeot renovado com motor Turbo 200, teto solar panorâmico e amplo porta-malas (modelos de 2020 a 2026)."
-  },
-  {
-    id: 11,
-    brand: "Fiat",
-    model: "Argo Trekking",
-    category: "Hatch",
-    year: 2026,
-    years: [2021, 2022, 2023, 2024, 2025, 2026],
-    color: "#dc2626",
-    engine: "1.3 Firefly Flex",
-    power: "107 cv",
-    torque: "13,7 kgfm",
-    transmission: "CVT 7 marchas",
-    acceleration: "10,8 s (0-100 km/h)",
-    consumption: "12,8 km/l (G) cidade",
-    trunk: "300 litros",
-    price: "R$ 99.990",
-    priceValue: 99990,
-    maintenance: "R$ 2.900 / ano",
-    maintenanceValue: 2900,
-    image2d: "assets/argo.jpg",
-    description: "Hatch aventureiro com suspensão elevada, ótimo custo de manutenção e robustez para o piso urbano brasileiro."
-  },
-  {
-    id: 12,
-    brand: "Hyundai",
-    model: "HB20 Platinum",
-    category: "Hatch",
-    year: 2026,
-    years: [2020, 2021, 2022, 2023, 2024, 2025, 2026],
-    color: "#94a3b8",
-    engine: "1.0 TGDI Turbo Flex",
-    power: "120 cv",
-    torque: "17,5 kgfm",
-    transmission: "Automático 6 marchas",
-    acceleration: "9,7 s (0-100 km/h)",
-    consumption: "12,4 km/l (G) cidade",
-    trunk: "300 litros",
-    price: "R$ 111.990",
-    priceValue: 111990,
-    maintenance: "R$ 3.100 / ano",
-    maintenanceValue: 3100,
-    image2d: "assets/hb20.jpg",
-    description: "Um dos hatches mais populares do Brasil, equipado com motor turbo econômico, pacote de segurança completo e 5 anos de garantia."
-  }
-];
-
-const paintPalette = ["#dc2626", "#2563eb", "#06b6d4", "#eab308", "#cbd5e1", "#1e293b"];
-
-const carsGrid = document.getElementById("carsGrid");
-const searchInput = document.getElementById("searchInput");
-const yearFilter = document.getElementById("yearFilter");
-const filterButtons = document.querySelectorAll(".filter-btn");
-const resultsCount = document.getElementById("resultsCount");
-const emptyState = document.getElementById("emptyState");
-const clearFiltersBtn = document.getElementById("clearFiltersBtn");
-const carModal = document.getElementById("carModal");
-const modalBody = document.getElementById("modalBody");
-const closeModalBtn = document.getElementById("closeModalBtn");
-
-let activeCategory = "Todos";
-let activeYear = "Todos";
-let searchTerm = "";
-let activeAnimationId = null;
-
-function getCarSummary(car) {
-  const v = car.versions && car.versions.length > 0 ? car.versions[0] : car;
-  return {
-    engine: v.engine || car.engine || "1.0 Turbo",
-    power: v.power || car.power || "130 cv",
-    price: v.price || car.price || "R$ 120.000",
-    priceValue: v.priceValue || car.priceValue || 120000,
-    maintenance: v.maintenance || car.maintenance || "R$ 3.500 / ano",
-    maintenanceValue: v.maintenanceValue || car.maintenanceValue || 3500,
-    consumption: v.consumption || car.consumption || "12,0 km/l",
-    torque: v.torque || car.torque || "20,0 kgfm",
-    transmission: v.transmission || car.transmission || "Automático",
-    acceleration: v.acceleration || car.acceleration || "9,5 s",
-    trunk: car.trunk || "350 litros"
-  };
-}
-
-function build3DCar(category, hexColor) {
-  const group = new THREE.Group();
-  const bodyMat = new THREE.MeshStandardMaterial({
-    color: new THREE.Color(hexColor || "#3b82f6"),
-    metalness: 0.65,
-    roughness: 0.25
-  });
-  const glassMat = new THREE.MeshStandardMaterial({
-    color: 0x0f172a,
-    metalness: 0.9,
-    roughness: 0.1
-  });
-  const tireMat = new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.85 });
-  const rimMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.85, roughness: 0.2 });
-
-  const isSUV = category === "SUV";
-  const isSport = category === "Esportivo";
-  const isElectric = category === "Elétrico";
-  const isHatch = category === "Hatch";
-
-  const bodyH = isSUV ? 0.65 : isSport ? 0.42 : 0.5;
-  const bodyL = isElectric || isHatch ? 3.5 : 4.0;
-  const bodyW = isSport ? 1.85 : 1.72;
-  const clearance = isSUV ? 0.48 : isSport ? 0.3 : 0.36;
-
-  const chassis = new THREE.Mesh(new THREE.BoxGeometry(bodyL, bodyH, bodyW), bodyMat);
-  chassis.position.y = clearance + bodyH / 2;
-  group.add(chassis);
-
-  const cabinL = isSport ? 1.7 : isSUV ? 2.2 : 2.0;
-  const cabinH = isSUV ? 0.58 : isSport ? 0.4 : 0.5;
-  const cabin = new THREE.Mesh(new THREE.BoxGeometry(cabinL, cabinH, bodyW - 0.18), glassMat);
-  cabin.position.set(isSport ? -0.2 : -0.1, clearance + bodyH + cabinH / 2 - 0.04, 0);
-  group.add(cabin);
-
-  if (isSport) {
-    const wing = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.06, bodyW - 0.1), bodyMat);
-    wing.position.set(-bodyL / 2 + 0.18, clearance + bodyH + 0.18, 0);
-    group.add(wing);
-  }
-
-  const lightGeo = new THREE.BoxGeometry(0.06, 0.14, 0.34);
-  const headMat = new THREE.MeshBasicMaterial({ color: 0xfef08a });
-  const tailMat = new THREE.MeshBasicMaterial({ color: 0xef4444 });
-  [-bodyW / 2 + 0.28, bodyW / 2 - 0.28].forEach((zPos) => {
-    const head = new THREE.Mesh(lightGeo, headMat);
-    head.position.set(bodyL / 2 + 0.01, clearance + bodyH * 0.55, zPos);
-    group.add(head);
-
-    const tail = new THREE.Mesh(lightGeo, tailMat);
-    tail.position.set(-bodyL / 2 - 0.01, clearance + bodyH * 0.55, zPos);
-    group.add(tail);
-  });
-
-  const wheelR = isSUV ? 0.38 : 0.33;
-  const wheelPositions = [
-    [bodyL * 0.32, wheelR, bodyW / 2 + 0.02],
-    [bodyL * 0.32, wheelR, -bodyW / 2 - 0.02],
-    [-bodyL * 0.32, wheelR, bodyW / 2 + 0.02],
-    [-bodyL * 0.32, wheelR, -bodyW / 2 - 0.02]
-  ];
-
-  wheelPositions.forEach(([x, y, z]) => {
-    const tire = new THREE.Mesh(new THREE.CylinderGeometry(wheelR, wheelR, 0.24, 24), tireMat);
-    tire.rotation.x = Math.PI / 2;
-    tire.position.set(x, y, z);
-    group.add(tire);
-
-    const rim = new THREE.Mesh(new THREE.CylinderGeometry(wheelR * 0.58, wheelR * 0.58, 0.25, 16), rimMat);
-    rim.rotation.x = Math.PI / 2;
-    rim.position.set(x, y, z);
-    group.add(rim);
-  });
-
-  const dashMat = new THREE.MeshStandardMaterial({ color: 0x1f2937, roughness: 0.7 });
-  const dash = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.28, bodyW - 0.24), dashMat);
-  dash.position.set(0.55, clearance + bodyH + 0.08, 0);
-  group.add(dash);
-
-  const screen = new THREE.Mesh(
-    new THREE.BoxGeometry(0.04, 0.18, 0.28),
-    new THREE.MeshBasicMaterial({ color: 0x38bdf8 })
-  );
-  screen.position.set(0.32, clearance + bodyH + 0.16, 0);
-  group.add(screen);
-
-  const wheel = new THREE.Mesh(
-    new THREE.TorusGeometry(0.14, 0.025, 10, 24),
-    new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.5 })
-  );
-  wheel.rotation.y = Math.PI / 2;
-  wheel.position.set(0.28, clearance + bodyH + 0.16, -0.36);
-  group.add(wheel);
-
-  const seatMat = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.8 });
-  [-0.36, 0.36].forEach((zPos) => {
-    const seat = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.45, 0.42), seatMat);
-    seat.position.set(-0.35, clearance + bodyH + 0.12, zPos);
-    group.add(seat);
-  });
-
-  return { group, bodyMat, cabin, clearance, bodyH };
-}
-
-function renderCardThumbnail(car) {
-  if (typeof THREE === "undefined") return "";
-  const width = 400;
-  const height = 220;
-  const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(40, width / height, 0.1, 100);
-  camera.position.set(4.3, 2.1, 4.3);
-  camera.lookAt(0, 0.6, 0);
-
-  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-  renderer.setSize(width, height);
-
-  scene.add(new THREE.AmbientLight(0xffffff, 0.9));
-  const dir = new THREE.DirectionalLight(0xffffff, 1.4);
-  dir.position.set(5, 8, 5);
-  scene.add(dir);
-
-  const { group } = build3DCar(car.category, car.color);
-  scene.add(group);
-  renderer.render(scene, camera);
-  const dataUrl = renderer.domElement.toDataURL();
-  renderer.dispose();
-  return dataUrl;
-}
-
-const thumbnails = {};
-cars.forEach((car) => {
-  thumbnails[car.id] = renderCardThumbnail(car);
-});
-
-function renderCars() {
-  const filtered = cars.filter((car) => {
-    const matchesCategory = activeCategory === "Todos" || car.category === activeCategory;
-    const carYears = car.years || [car.year];
-    const matchesYear = activeYear === "Todos" || carYears.includes(Number(activeYear));
-    const summary = getCarSummary(car);
-    const text = `${car.brand} ${car.model} ${summary.engine} ${car.category}`.toLowerCase();
-    const matchesSearch = text.includes(searchTerm.trim().toLowerCase());
-    return matchesCategory && matchesYear && matchesSearch;
-  });
-
-  resultsCount.textContent = `${filtered.length} ${filtered.length === 1 ? "modelo encontrado" : "modelos encontrados"}`;
-
-  if (filtered.length === 0) {
-    carsGrid.innerHTML = "";
-    emptyState.classList.remove("hidden");
-    return;
-  }
-
-  emptyState.classList.add("hidden");
-  carsGrid.innerHTML = filtered
-    .map((car) => {
-      const s = getCarSummary(car);
-      const displayYear = activeYear !== "Todos" ? activeYear : car.year;
-      return `
-      <article class="car-card" data-id="${car.id}" tabindex="0" role="button" aria-label="Ver detalhes de ${car.brand} ${car.model}">
-        <div class="car-image-wrap">
-          <img src="${car.image2d || thumbnails[car.id]}" alt="${car.brand} ${car.model}" />
-          <span class="category-badge badge-${car.category}">${car.category}</span>
-        </div>
-        <div class="car-body">
-          <div class="car-header">
-            <div>
-              <div class="car-brand">${car.brand}</div>
-              <h2 class="car-title">${car.model}</h2>
-            </div>
-            <span class="car-year">${displayYear}</span>
-          </div>
-          <div class="car-specs">
-            <div class="spec-item">
-              <span>Motor</span>
-              <strong>${s.engine}</strong>
-            </div>
-            <div class="spec-item">
-              <span>Potência</span>
-              <strong>${s.power}</strong>
-            </div>
-          </div>
-          <div class="car-footer">
-            <span class="car-price">${s.price}</span>
-            <button class="btn-details" type="button">Ver em 3D</button>
-          </div>
-        </div>
-      </article>
-    `;
-    })
-    .join("");
-}
-
-function startInteractive3D(container, car) {
-  if (typeof THREE === "undefined") return;
-  const width = container.clientWidth || 680;
-  const height = container.clientHeight || 300;
-
-  const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(42, width / height, 0.1, 100);
-  camera.position.set(4.5, 2.2, 4.5);
-  camera.lookAt(0, 0.55, 0);
-
-  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-  renderer.setSize(width, height);
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-  container.appendChild(renderer.domElement);
-
-  scene.add(new THREE.AmbientLight(0xffffff, 0.9));
-  const keyLight = new THREE.DirectionalLight(0xffffff, 1.5);
-  keyLight.position.set(5, 8, 5);
-  scene.add(keyLight);
-
-  const { group, bodyMat, cabin, clearance, bodyH } = build3DCar(car.category, car.color);
-  scene.add(group);
-
-  let isInterior = false;
-  let isDragging = false;
-  let prevX = 0;
-
-  document.querySelectorAll(".view-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll(".view-btn").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      isInterior = btn.dataset.view === "interior";
-      cabin.visible = !isInterior;
-      if (isInterior) {
-        group.rotation.y = 0;
-        camera.position.set(-0.25, clearance + bodyH + 0.28, -0.36);
-        camera.lookAt(1.2, clearance + bodyH + 0.12, 0);
-      } else {
-        camera.position.set(4.5, 2.2, 4.5);
-        camera.lookAt(0, 0.55, 0);
-      }
-    });
-  });
-
-  container.addEventListener("pointerdown", (e) => {
-    isDragging = true;
-    prevX = e.clientX;
-  });
-  window.addEventListener("pointerup", () => {
-    isDragging = false;
-  });
-  container.addEventListener("pointermove", (e) => {
-    if (!isDragging) return;
-    const dx = e.clientX - prevX;
-    prevX = e.clientX;
-    if (isInterior) {
-      camera.rotation.y -= dx * 0.006;
-    } else {
-      group.rotation.y += dx * 0.01;
-    }
-  });
-
-  document.querySelectorAll(".color-dot").forEach((dot) => {
-    dot.addEventListener("click", () => {
-      document.querySelectorAll(".color-dot").forEach((d) => d.classList.remove("active"));
-      dot.classList.add("active");
-      bodyMat.color.set(dot.dataset.color);
-    });
-  });
-
-  function animate() {
-    activeAnimationId = requestAnimationFrame(animate);
-    if (!isDragging && !isInterior) group.rotation.y += 0.005;
-    renderer.render(scene, camera);
-  }
-  animate();
-}
-
-function openModal(carId) {
-  const car = cars.find((c) => c.id === Number(carId));
-  if (!car) return;
-
-  if (activeAnimationId) cancelAnimationFrame(activeAnimationId);
-
-  const carYears = car.years || [car.year];
-  const versions = car.versions && car.versions.length > 0 ? car.versions : [getCarSummary(car)];
-  const initial = versions[0];
-
-  modalBody.innerHTML = `
-    <div id="modal3DViewer" class="modal-viewer-wrap">
-      <div class="view-toggle">
-        <button class="view-btn active" data-view="exterior" type="button">3D Externo</button>
-        <button class="view-btn" data-view="interior" type="button">3D Interno</button>
-      </div>
-      <span class="viewer-hint">Arraste para girar o modelo 3D</span>
-    </div>
-    <div class="modal-info">
-      <div class="color-picker-bar">
-        <span>Cor da pintura:</span>
-        ${paintPalette
-          .map(
-            (hex) =>
-              `<button class="color-dot ${hex === car.color ? "active" : ""}" style="background:${hex}" data-color="${hex}" aria-label="Cor ${hex}"></button>`
-          )
-          .join("")}
-      </div>
-      <div class="modal-selectors">
-        <div class="select-group">
-          <label for="modalYearSelect">Ano</label>
-          <select id="modalYearSelect">
-            ${carYears
-              .slice()
-              .reverse()
-              .map((y) => `<option value="${y}">${y}</option>`)
-              .join("")}
-          </select>
-        </div>
-        <div class="select-group">
-          <label for="modalVersionSelect">Versão</label>
-          <select id="modalVersionSelect">
-            ${versions.map((v, idx) => `<option value="${idx}">${v.name || "Única"}</option>`).join("")}
-          </select>
-        </div>
-      </div>
-      <div class="modal-top">
-        <div>
-          <div class="car-brand">${car.brand} • ${car.category}</div>
-          <h2 id="modalTitle" class="car-title" style="font-size: 1.5rem;">${car.model}</h2>
-        </div>
-        <div id="modalPrice" class="car-price" style="font-size: 1.35rem;">${initial.price || car.price}</div>
-      </div>
-      <p class="modal-desc">${car.description || ""}</p>
-      <div class="modal-specs-grid">
-        <div class="modal-spec-box"><span>Motor</span><strong id="specEngine">${initial.engine || car.engine}</strong></div>
-        <div class="modal-spec-box"><span>Potência</span><strong id="specPower">${initial.power || car.power}</strong></div>
-        <div class="modal-spec-box"><span>Torque</span><strong>${initial.torque || car.torque || "20,0 kgfm"}</strong></div>
-        <div class="modal-spec-box"><span>Câmbio</span><strong>${initial.transmission || car.transmission || "Automático"}</strong></div>
-        <div class="modal-spec-box"><span>0 a 100 km/h</span><strong>${initial.acceleration || car.acceleration || "9,5 s"}</strong></div>
-        <div class="modal-spec-box"><span>Consumo / Autonomia</span><strong>${initial.consumption || car.consumption || "12,0 km/l"}</strong></div>
-        <div class="modal-spec-box"><span>Porta-malas</span><strong>${car.trunk || "350 litros"}</strong></div>
-      </div>
-    </div>
-  `;
-
-  const versionSelect = document.getElementById("modalVersionSelect");
-  versionSelect.addEventListener("change", () => {
-    const v = versions[Number(versionSelect.value)] || initial;
-    document.getElementById("modalPrice").textContent = v.price || car.price;
-    document.getElementById("specEngine").textContent = v.engine || car.engine;
-    document.getElementById("specPower").textContent = v.power || car.power;
-  });
-
-  carModal.classList.remove("hidden");
-  document.body.style.overflow = "hidden";
-  startInteractive3D(document.getElementById("modal3DViewer"), car);
-}
-
-function closeModal() {
-  if (activeAnimationId) cancelAnimationFrame(activeAnimationId);
-  carModal.classList.add("hidden");
-  document.body.style.overflow = "";
-}
-
-searchInput.addEventListener("input", (e) => {
-  searchTerm = e.target.value;
-  renderCars();
-});
-
-yearFilter.addEventListener("change", (e) => {
-  activeYear = e.target.value;
-  renderCars();
-});
-
-filterButtons.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    filterButtons.forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
-    activeCategory = btn.dataset.category;
-    renderCars();
-  });
-});
-
-clearFiltersBtn.addEventListener("click", () => {
-  activeCategory = "Todos";
-  activeYear = "Todos";
-  searchTerm = "";
-  searchInput.value = "";
-  yearFilter.value = "Todos";
-  filterButtons.forEach((b) => b.classList.toggle("active", b.dataset.category === "Todos"));
-  renderCars();
-});
-
-carsGrid.addEventListener("click", (e) => {
-  const card = e.target.closest(".car-card");
-  if (card) openModal(card.dataset.id);
-});
-
-carsGrid.addEventListener("keydown", (e) => {
-  if (e.key === "Enter" || e.key === " ") {
-    const card = e.target.closest(".car-card");
-    if (card) {
-      e.preventDefault();
-      openModal(card.dataset.id);
-    }
-  }
-});
-
-closeModalBtn.addEventListener("click", closeModal);
-carModal.addEventListener("click", (e) => {
-  if (e.target === carModal) closeModal();
-});
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && !carModal.classList.contains("hidden")) closeModal();
-});
-
+// InicializaÃ§Ã£o
 renderCars();
-
-// --- Abas, Comparativo e Consultor IA ---
-const tabButtons = document.querySelectorAll(".tab-btn");
-const catalogSection = document.getElementById("catalogSection");
-const catalogControls = document.getElementById("catalogControls");
-const compareSection = document.getElementById("compareSection");
-const aiSection = document.getElementById("aiSection");
-const compareCarA = document.getElementById("compareCarA");
-const compareCarB = document.getElementById("compareCarB");
-const verdictBox = document.getElementById("verdictBox");
-const compareTableWrap = document.getElementById("compareTableWrap");
-
-tabButtons.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    tabButtons.forEach((b) => {
-      b.classList.remove("active");
-      b.setAttribute("aria-selected", "false");
-    });
-    btn.classList.add("active");
-    btn.setAttribute("aria-selected", "true");
-
-    const tab = btn.dataset.tab;
-    catalogSection.classList.toggle("hidden", tab !== "catalog");
-    catalogControls.classList.toggle("hidden", tab !== "catalog");
-    compareSection.classList.toggle("hidden", tab !== "compare");
-    aiSection.classList.toggle("hidden", tab !== "ai");
-  });
-});
-
-function initCompare() {
-  const options = cars
-    .map((c) => `<option value="${c.id}">${c.brand} ${c.model} (${c.category})</option>`)
-    .join("");
-  compareCarA.innerHTML = options;
-  compareCarB.innerHTML = options;
-  compareCarA.value = String(cars[0].id);
-  compareCarB.value = String(cars[cars.length - 1].id);
-  renderCompare();
-}
-
-function renderCompare() {
-  const carA = cars.find((c) => c.id === Number(compareCarA.value));
-  const carB = cars.find((c) => c.id === Number(compareCarB.value));
-  if (!carA || !carB) return;
-
-  const sA = getCarSummary(carA);
-  const sB = getCarSummary(carB);
-
-  const priceWinnerA = sA.priceValue < sB.priceValue;
-  const priceWinnerB = sB.priceValue < sA.priceValue;
-  const maintWinnerA = sA.maintenanceValue < sB.maintenanceValue;
-  const maintWinnerB = sB.maintenanceValue < sA.maintenanceValue;
-
-  const totalA = sA.priceValue + sA.maintenanceValue * 3;
-  const totalB = sB.priceValue + sB.maintenanceValue * 3;
-
-  let verdictText = "";
-  if (carA.id === carB.id) {
-    verdictText = "Selecione dois modelos diferentes para ver o veredito de custo-benefício.";
-  } else if (totalA < totalB) {
-    const diff = (totalB - totalA).toLocaleString("pt-BR");
-    verdictText = `<strong>${carA.brand} ${carA.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carB.brand} ${carB.model}.`;
-  } else {
-    const diff = (totalA - totalB).toLocaleString("pt-BR");
-    verdictText = `<strong>${carB.brand} ${carB.model}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${carA.brand} ${carA.model}.`;
-  }
-
-  verdictBox.innerHTML = `<h3>Veredito Custo-Benefício</h3><p>${verdictText}</p>`;
-
-  compareTableWrap.innerHTML = `
-    <table class="compare-table">
-      <thead>
-        <tr>
-          <th>Especificação</th>
-          <th>${carA.brand} ${carA.model}</th>
-          <th>${carB.brand} ${carB.model}</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr><td>Preço estimado</td><td class="${priceWinnerA ? "winner" : ""}">${sA.price}</td><td class="${priceWinnerB ? "winner" : ""}">${sB.price}</td></tr>
-        <tr><td>Manutenção anual est.</td><td class="${maintWinnerA ? "winner" : ""}">${sA.maintenance}</td><td class="${maintWinnerB ? "winner" : ""}">${sB.maintenance}</td></tr>
-        <tr><td>Motor</td><td>${sA.engine}</td><td>${sB.engine}</td></tr>
-        <tr><td>Potência</td><td>${sA.power}</td><td>${sB.power}</td></tr>
-        <tr><td>Consumo / Autonomia</td><td>${sA.consumption}</td><td>${sB.consumption}</td></tr>
-      </tbody>
-    </table>
-  `;
-}
-
-compareCarA.addEventListener("change", renderCompare);
-compareCarB.addEventListener("change", renderCompare);
 initCompare();
 
-// --- Consultor IA ---
-const aiRecommendBtn = document.getElementById("aiRecommendBtn");
-const aiResults = document.getElementById("aiResults");
-
-aiRecommendBtn.addEventListener("click", () => {
-  const budget = Number(document.getElementById("aiBudget").value);
-  const enginePref = document.getElementById("aiEngine").value;
-  const purpose = document.getElementById("aiPurpose").value;
-  const catPref = document.getElementById("aiCategory").value;
-
-  const scored = cars.map((car) => {
-    const s = getCarSummary(car);
-    let score = 0;
-    const reasons = [];
-
-    if (s.priceValue <= budget) {
-      score += 40;
-      reasons.push("dentro do seu orçamento");
-    }
-    if (catPref === "Qualquer" || car.category === catPref) {
-      score += 30;
-      if (catPref !== "Qualquer") reasons.push(`categoria ${car.category}`);
-    }
-    if (enginePref === "Qualquer" || s.engine.toLowerCase().includes(enginePref.toLowerCase())) {
-      score += 20;
-      if (enginePref !== "Qualquer") reasons.push(`motorização ${enginePref}`);
-    }
-    if (purpose === "economia" && s.maintenanceValue <= 3600) {
-      score += 15;
-      reasons.push("baixa manutenção anual");
-    } else if (purpose === "familia" && (car.category === "SUV" || car.category === "Sedan")) {
-      score += 15;
-      reasons.push("bom espaço para família e viagens");
-    } else if (purpose === "esporte" && (car.category === "Esportivo" || parseInt(s.power, 10) >= 180)) {
-      score += 15;
-      reasons.push("alta potência e desempenho");
-    } else if (purpose === "cidade" && (car.category === "Hatch" || car.category === "Elétrico")) {
-      score += 15;
-      reasons.push("ágil para o trânsito urbano");
-    }
-
-    return { car, summary: s, score, reasons };
-  });
-
-  scored.sort((a, b) => b.score - a.score);
-  const top3 = scored.slice(0, 3);
-
-  aiResults.innerHTML = top3
-    .map(
-      ({ car, summary, score, reasons }) => `
-      <div class="ai-rec-card">
-        <span class="ai-match-badge">${Math.min(score, 100)}% compatível</span>
-        <h3>${car.brand} ${car.model} (${car.category})</h3>
-        <p style="color:var(--text-muted);font-size:0.88rem;">
-          ${reasons.length > 0 ? "Destaque: " + reasons.join(", ") + "." : "Boa opção geral do catálogo."}
-        </p>
-        <div style="font-weight:700;color:#60a5fa;">${summary.price} • ${summary.engine} (${summary.power})</div>
-        <button class="btn-details" type="button" onclick="openModal(${car.id})">Ver em 3D</button>
-      </div>
-    `
-    )
-    .join("");
-});
