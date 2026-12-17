@@ -1,4 +1,4 @@
-﻿
+
 const cars = [
   {
     id: 1,
@@ -9,7 +9,7 @@ const cars = [
     color: "#1e3a5f",
     image2d: "assets/compass.jpg",
     trunk: "476 litros",
-    description: "Um dos SUVs mÃ©dios mais vendidos do Brasil, combinando acabamento refinado, pacote completo de assistÃªncia Ã  conduÃ§Ã£o e motor turbo.",
+    description: "Um dos SUVs médios mais vendidos do Brasil, combinando acabamento refinado, pacote completo de assistência à condução e motor turbo.",
     versions: [
       {
         name: "Longitude T270",
@@ -23,7 +23,7 @@ const cars = [
         wheelbase: "2.636 mm",
         wheelbaseValue: 2636,
         drivetrain: "Dianteira (4x2)",
-        transmission: "AutomÃ¡tico 6 marchas",
+        transmission: "Automático 6 marchas",
         acceleration: "8,8 s (0-100 km/h)",
         consumption: "10,4 km/l (G) cidade",
         consumptionValue: 10.4,
@@ -44,7 +44,7 @@ const cars = [
         wheelbase: "2.636 mm",
         wheelbaseValue: 2636,
         drivetrain: "Integral (4x4)",
-        transmission: "AutomÃ¡tico 9 marchas",
+        transmission: "Automático 9 marchas",
         acceleration: "6,3 s (0-100 km/h)",
         consumption: "8,3 km/l (G) cidade",
         consumptionValue: 8.3,
@@ -65,7 +65,7 @@ const cars = [
         wheelbase: "2.636 mm",
         wheelbaseValue: 2636,
         drivetrain: "Dianteira (4x2)",
-        transmission: "AutomÃ¡tico 6 marchas",
+        transmission: "Automático 6 marchas",
         acceleration: "8,9 s (0-100 km/h)",
         consumption: "10,4 km/l (G) cidade",
         consumptionValue: 10.4,
@@ -85,12 +85,12 @@ const cars = [
     color: "#cbd5e1",
     image2d: "assets/toyota_corolla-altis_brochure_218_720x430px.png",
     trunk: "470 litros",
-    description: "ReferÃªncia em confiabilidade e economia de combustÃ­vel no segmento de sedans mÃ©dios, com sistema hÃ­brido flex pioneiro no mercado brasileiro.",
+    description: "Referência em confiabilidade e economia de combustível no segmento de sedans médios, com sistema híbrido flex pioneiro no mercado brasileiro.",
     versions: [
       {
         name: "Altis Hybrid Premium",
         year: 2026,
-        engine: "1.8 HÃ­brido Flex",
+        engine: "1.8 Híbrido Flex",
         power: "122 cv",
         torque: "16,6 kgfm",
         torqueValue: 16.6,
@@ -157,16 +157,16 @@ const cars = [
     brand: "BYD",
     model: "Dolphin",
     shape: "electric-hatch",
-    category: "ElÃ©trico",
+    category: "Elétrico",
     color: "#06b6d4",
     image2d: "assets/byd (2).jfif",
     trunk: "345 litros",
-    description: "Hatchback 100% elÃ©trico que popularizou os veÃ­culos a bateria no Brasil, com central multimÃ­dia giratÃ³ria, teto panorÃ¢mico e recarga rÃ¡pida.",
+    description: "Hatchback 100% elétrico que popularizou os veículos a bateria no Brasil, com central multimídia giratória, teto panorâmico e recarga rápida.",
     versions: [
       {
         name: "Plus (60,5 kWh)",
         year: 2026,
-        engine: "ElÃ©trico Dianteiro",
+        engine: "Elétrico Dianteiro",
         power: "204 cv",
         torque: "31,6 kgfm",
         torqueValue: 31.6,
@@ -175,7 +175,7 @@ const cars = [
         wheelbase: "2.700 mm",
         wheelbaseValue: 2700,
         drivetrain: "Dianteira (FWD)",
-        transmission: "AutomÃ¡tico 1 marcha",
+        transmission: "Automático 1 marcha",
         acceleration: "7,0 s (0-100 km/h)",
         consumption: "330 km / 5,4 km/kWh",
         consumptionValue: 22.0,
@@ -187,7 +187,7 @@ const cars = [
       {
         name: "GS (44,9 kWh)",
         year: 2025,
-        engine: "ElÃ©trico Dianteiro",
+        engine: "Elétrico Dianteiro",
         power: "95 cv",
         torque: "18,3 kgfm",
         torqueValue: 18.3,
@@ -196,7 +196,7 @@ const cars = [
         wheelbase: "2.700 mm",
         wheelbaseValue: 2700,
         drivetrain: "Dianteira (FWD)",
-        transmission: "AutomÃ¡tico 1 marcha",
+        transmission: "Automático 1 marcha",
         acceleration: "10,9 s (0-100 km/h)",
         consumption: "291 km / 6,4 km/kWh",
         consumptionValue: 24.5,
@@ -216,7 +216,7 @@ const cars = [
     color: "#dc2626",
     image2d: "assets/porsche-911.webp",
     trunk: "135 litros",
-    description: "Ãcone dos esportivos mundiais, entrega dirigibilidade precisa, motor traseiro biturbo e desempenho de pista com conforto para uso diÃ¡rio.",
+    description: "Ícone dos esportivos mundiais, entrega dirigibilidade precisa, motor traseiro biturbo e desempenho de pista com conforto para uso diário.",
     versions: [
       {
         name: "Carrera",
@@ -242,7 +242,7 @@ const cars = [
       {
         name: "Carrera GTS T-Hybrid",
         year: 2026,
-        engine: "3.6 Boxer Turbo HÃ­brido",
+        engine: "3.6 Boxer Turbo Híbrido",
         power: "541 cv",
         torque: "62,2 kgfm",
         torqueValue: 62.2,
@@ -271,7 +271,7 @@ const cars = [
     color: "#475569",
     image2d: "assets/nivus.jpg",
     trunk: "415 litros",
-    description: "SUV cupÃª compacto projetado no Brasil, com visual esportivo, painel digital configurÃ¡vel e Ã³timo espaÃ§o de porta-malas.",
+    description: "SUV cupê compacto projetado no Brasil, com visual esportivo, painel digital configurável e ótimo espaço de porta-malas.",
     versions: [
       {
         name: "Highline 200 TSI",
@@ -285,7 +285,7 @@ const cars = [
         wheelbase: "2.566 mm",
         wheelbaseValue: 2566,
         drivetrain: "Dianteira (FWD)",
-        transmission: "AutomÃ¡tico 6 marchas",
+        transmission: "Automático 6 marchas",
         acceleration: "9,9 s (0-100 km/h)",
         consumption: "12,1 km/l (G) cidade",
         consumptionValue: 12.1,
@@ -306,7 +306,7 @@ const cars = [
         wheelbase: "2.566 mm",
         wheelbaseValue: 2566,
         drivetrain: "Dianteira (FWD)",
-        transmission: "AutomÃ¡tico 6 marchas",
+        transmission: "Automático 6 marchas",
         acceleration: "8,4 s (0-100 km/h)",
         consumption: "11,2 km/l (G) cidade",
         consumptionValue: 11.2,
@@ -327,7 +327,7 @@ const cars = [
         wheelbase: "2.566 mm",
         wheelbaseValue: 2566,
         drivetrain: "Dianteira (FWD)",
-        transmission: "AutomÃ¡tico 6 marchas",
+        transmission: "Automático 6 marchas",
         acceleration: "10,0 s (0-100 km/h)",
         consumption: "12,1 km/l (G) cidade",
         consumptionValue: 12.1,
@@ -347,12 +347,12 @@ const cars = [
     color: "#1e293b",
     image2d: "assets/civic-touring.jpg",
     trunk: "495 litros",
-    description: "Sedan mÃ©dio com foco em sofisticaÃ§Ã£o e dinÃ¢mica apurada, equipado com sistema hÃ­brido que prioriza a traÃ§Ã£o elÃ©trica na maior parte do tempo.",
+    description: "Sedan médio com foco em sofisticação e dinâmica apurada, equipado com sistema híbrido que prioriza a tração elétrica na maior parte do tempo.",
     versions: [
       {
         name: "Touring e:HEV",
         year: 2026,
-        engine: "2.0 HÃ­brido",
+        engine: "2.0 Híbrido",
         power: "184 cv",
         torque: "32,1 kgfm",
         torqueValue: 32.1,
@@ -398,16 +398,16 @@ const cars = [
     brand: "Volvo",
     model: "EX30",
     shape: "suv-electric",
-    category: "ElÃ©trico",
+    category: "Elétrico",
     color: "#eab308",
     image2d: "assets/volvo-ex30.jpg",
     trunk: "318 litros",
-    description: "SUV compacto premium 100% elÃ©trico com design escandinavo minimalista, materiais reciclados e foco mÃ¡ximo em seguranÃ§a ativa.",
+    description: "SUV compacto premium 100% elétrico com design escandinavo minimalista, materiais reciclados e foco máximo em segurança ativa.",
     versions: [
       {
         name: "Ultra Extended Range",
         year: 2026,
-        engine: "ElÃ©trico Traseiro (69 kWh)",
+        engine: "Elétrico Traseiro (69 kWh)",
         power: "272 cv",
         torque: "35,0 kgfm",
         torqueValue: 35.0,
@@ -416,7 +416,7 @@ const cars = [
         wheelbase: "2.650 mm",
         wheelbaseValue: 2650,
         drivetrain: "Traseira (RWD)",
-        transmission: "AutomÃ¡tico 1 marcha",
+        transmission: "Automático 1 marcha",
         acceleration: "5,3 s (0-100 km/h)",
         consumption: "338 km / 4,9 km/kWh",
         consumptionValue: 20.5,
@@ -428,7 +428,7 @@ const cars = [
       {
         name: "Core Single Engine",
         year: 2025,
-        engine: "ElÃ©trico Traseiro (51 kWh)",
+        engine: "Elétrico Traseiro (51 kWh)",
         power: "272 cv",
         torque: "35,0 kgfm",
         torqueValue: 35.0,
@@ -437,7 +437,7 @@ const cars = [
         wheelbase: "2.650 mm",
         wheelbaseValue: 2650,
         drivetrain: "Traseira (RWD)",
-        transmission: "AutomÃ¡tico 1 marcha",
+        transmission: "Automático 1 marcha",
         acceleration: "5,7 s (0-100 km/h)",
         consumption: "250 km / 4,9 km/kWh",
         consumptionValue: 20.5,
@@ -457,7 +457,7 @@ const cars = [
     color: "#2563eb",
     image2d: "assets/mustang-gt.jpg",
     trunk: "382 litros",
-    description: "O clÃ¡ssico muscle car norte-americano em sua geraÃ§Ã£o mais moderna, mantendo o ronco inconfundÃ­vel do motor V8 aspirado.",
+    description: "O clássico muscle car norte-americano em sua geração mais moderna, mantendo o ronco inconfundível do motor V8 aspirado.",
     versions: [
       {
         name: "GT Performance V8",
@@ -471,7 +471,7 @@ const cars = [
         wheelbase: "2.719 mm",
         wheelbaseValue: 2719,
         drivetrain: "Traseira (RWD)",
-        transmission: "AutomÃ¡tico 10 marchas",
+        transmission: "Automático 10 marchas",
         acceleration: "4,3 s (0-100 km/h)",
         consumption: "6,2 km/l (G) cidade",
         consumptionValue: 6.2,
@@ -512,7 +512,7 @@ const cars = [
     color: "#dc2626",
     image2d: "assets/vw-polo.jpg",
     trunk: "300 litros",
-    description: "Um dos hatches mais vendidos do paÃ­s, destacado pela plataforma modular MQB, Ã³tima dirigibilidade e versÃµes turbo eficientes.",
+    description: "Um dos hatches mais vendidos do país, destacado pela plataforma modular MQB, ótima dirigibilidade e versões turbo eficientes.",
     versions: [
       {
         name: "Highline 170 TSI",
@@ -526,7 +526,7 @@ const cars = [
         wheelbase: "2.566 mm",
         wheelbaseValue: 2566,
         drivetrain: "Dianteira (FWD)",
-        transmission: "AutomÃ¡tico 6 marchas",
+        transmission: "Automático 6 marchas",
         acceleration: "10,5 s (0-100 km/h)",
         consumption: "13,5 km/l (G) cidade",
         consumptionValue: 13.5,
@@ -547,7 +547,7 @@ const cars = [
         wheelbase: "2.566 mm",
         wheelbaseValue: 2566,
         drivetrain: "Dianteira (FWD)",
-        transmission: "AutomÃ¡tico 6 marchas",
+        transmission: "Automático 6 marchas",
         acceleration: "8,3 s (0-100 km/h)",
         consumption: "11,6 km/l (G) cidade",
         consumptionValue: 11.6,
@@ -588,7 +588,7 @@ const cars = [
     color: "#cbd5e1",
     image2d: "assets/argo.jpg",
     trunk: "300 litros",
-    description: "Hatchback compacto urbano com excelente custo de manutenÃ§Ã£o, suspensÃ£o acertada para o piso brasileiro e opÃ§Ã£o de cÃ¢mbio automÃ¡tico CVT.",
+    description: "Hatchback compacto urbano com excelente custo de manutenção, suspensão acertada para o piso brasileiro e opção de câmbio automático CVT.",
     versions: [
       {
         name: "Trekking 1.3 CVT",
@@ -602,7 +602,7 @@ const cars = [
         wheelbase: "2.521 mm",
         wheelbaseValue: 2521,
         drivetrain: "Dianteira (FWD)",
-        transmission: "AutomÃ¡tico CVT 7m",
+        transmission: "Automático CVT 7m",
         acceleration: "11,2 s (0-100 km/h)",
         consumption: "12,8 km/l (G) cidade",
         consumptionValue: 12.8,
@@ -636,14 +636,14 @@ const cars = [
   },
   {
     id: 11,
-    brand: "CitroÃ«n",
-    model: "C3 (Nova GeraÃ§Ã£o)",
+    brand: "Citroën",
+    model: "C3 (Nova Geração)",
     shape: "suv-hatch",
     category: "Hatch",
     color: "#06b6d4",
     image2d: "assets/citroen-c3.jpg",
     trunk: "315 litros",
-    description: "Hatch compacto com atitude de SUV, altura elevada do solo, posiÃ§Ã£o de dirigir mais alta e nova opÃ§Ã£o com motor Turbo 200.",
+    description: "Hatch compacto com atitude de SUV, altura elevada do solo, posição de dirigir mais alta e nova opção com motor Turbo 200.",
     versions: [
       {
         name: "You! Turbo 200 CVT",
@@ -657,7 +657,7 @@ const cars = [
         wheelbase: "2.540 mm",
         wheelbaseValue: 2540,
         drivetrain: "Dianteira (FWD)",
-        transmission: "AutomÃ¡tico CVT 7m",
+        transmission: "Automático CVT 7m",
         acceleration: "8,4 s (0-100 km/h)",
         consumption: "11,8 km/l (G) cidade",
         consumptionValue: 11.8,
@@ -698,7 +698,7 @@ const cars = [
     color: "#2563eb",
     image2d: "assets/hb20.jpg",
     trunk: "300 litros",
-    description: "Um dos lÃ­deres de vendas no Brasil, destaca-se pelo pacote tecnolÃ³gico, painel digital e motor 1.0 TGDI Ã¡gil e econÃ´mico.",
+    description: "Um dos líderes de vendas no Brasil, destaca-se pelo pacote tecnológico, painel digital e motor 1.0 TGDI ágil e econômico.",
     versions: [
       {
         name: "Platinum Safety 1.0 TGDI",
@@ -712,7 +712,7 @@ const cars = [
         wheelbase: "2.530 mm",
         wheelbaseValue: 2530,
         drivetrain: "Dianteira (FWD)",
-        transmission: "AutomÃ¡tico 6 marchas",
+        transmission: "Automático 6 marchas",
         acceleration: "10,7 s (0-100 km/h)",
         consumption: "12,6 km/l (G) cidade",
         consumptionValue: 12.6,
@@ -770,7 +770,7 @@ let activeCategory = "Todos";
 let searchTerm = "";
 let activeAnimationId = null;
 
-// Armazena a versÃ£o selecionada para cada carro no catÃ¡logo
+// Armazena a versão selecionada para cada carro no catálogo
 const selectedVersionByCar = {};
 cars.forEach((car) => {
   selectedVersionByCar[car.id] = 0;
@@ -836,7 +836,7 @@ function build3DCar(car, hexColor) {
     });
   }
 
-  // AerofÃ³lio para esportivos
+  // Aerofólio para esportivos
   if (specs.wing) {
     const wing = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.06, specs.W - 0.08), bodyMat);
     wing.position.set(-specs.L / 2 + 0.18, specs.clear + specs.H + 0.18, 0);
@@ -848,7 +848,7 @@ function build3DCar(car, hexColor) {
   grille.position.set(specs.L / 2 + 0.01, specs.clear + specs.H * 0.42, 0);
   group.add(grille);
 
-  // FarÃ³is dianteiros e lanternas traseiras
+  // Faróis dianteiros e lanternas traseiras
   const lightGeo = new THREE.BoxGeometry(0.06, 0.13, 0.32);
   const headMat = new THREE.MeshBasicMaterial({ color: 0xfef08a });
   const tailMat = new THREE.MeshBasicMaterial({ color: 0xef4444 });
@@ -882,7 +882,7 @@ function build3DCar(car, hexColor) {
     group.add(rim);
   });
 
-  // Interior detalhado (painel, volante, tela multimÃ­dia, console e bancos)
+  // Interior detalhado (painel, volante, tela multimídia, console e bancos)
   const dashMat = new THREE.MeshStandardMaterial({ color: 0x1f2937, roughness: 0.7 });
   const dash = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.28, specs.W - 0.24), dashMat);
   dash.position.set(specs.cabX + 0.62, specs.clear + specs.H + 0.08, 0);
@@ -983,7 +983,7 @@ function renderCars() {
           </div>
 
           <div class="card-version-selector" style="margin: 8px 0;">
-            <select class="card-version-select" data-car-id="${car.id}" aria-label="Selecionar ano e versÃ£o de ${car.brand} ${car.model}" style="width:100%;padding:6px 8px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#f8fafc;font-size:0.82rem;">
+            <select class="card-version-select" data-car-id="${car.id}" aria-label="Selecionar ano e versão de ${car.brand} ${car.model}" style="width:100%;padding:6px 8px;border-radius:6px;border:1px solid #334155;background:#0f172a;color:#f8fafc;font-size:0.82rem;">
               ${car.versions
           .map(
             (v, idx) =>
@@ -999,7 +999,7 @@ function renderCars() {
               <strong>${currentVer.engine}</strong>
             </div>
             <div class="spec-item">
-              <span>PotÃªncia / Torque</span>
+              <span>Potência / Torque</span>
               <strong>${currentVer.power} â€¢ ${currentVer.torque}</strong>
             </div>
           </div>
@@ -1096,21 +1096,21 @@ function startInteractive3D(container, car) {
 
 function updateModalSpecs(car, versionIndex) {
   const ver = car.versions[versionIndex] || car.versions[0];
-  document.getElementById("modalHeaderMeta").textContent = `${car.brand} â€¢ ${car.category} â€¢ ${ver.year}`;
+  document.getElementById("modalHeaderMeta").textContent = `${car.brand} • ${car.category} • ${ver.year}`;
   document.getElementById("modalTitle").textContent = `${car.model} ${ver.name}`;
   document.getElementById("modalPrice").textContent = ver.price;
   document.getElementById("modalSpecsGrid").innerHTML = `
     <div class="modal-spec-box"><span>Motor</span><strong>${ver.engine}</strong></div>
-    <div class="modal-spec-box"><span>PotÃªncia</span><strong>${ver.power}</strong></div>
+    <div class="modal-spec-box"><span>Potência</span><strong>${ver.power}</strong></div>
     <div class="modal-spec-box"><span>Torque</span><strong>${ver.torque}</strong></div>
     <div class="modal-spec-box"><span>Velocidade Final</span><strong>${ver.topSpeed}</strong></div>
     <div class="modal-spec-box"><span>0 a 100 km/h</span><strong>${ver.acceleration}</strong></div>
     <div class="modal-spec-box"><span>Consumo / Autonomia</span><strong>${ver.consumption}</strong></div>
     <div class="modal-spec-box"><span>Entre-eixos</span><strong>${ver.wheelbase}</strong></div>
-    <div class="modal-spec-box"><span>TraÃ§Ã£o</span><strong>${ver.drivetrain}</strong></div>
-    <div class="modal-spec-box"><span>CÃ¢mbio</span><strong>${ver.transmission}</strong></div>
+    <div class="modal-spec-box"><span>Tração</span><strong>${ver.drivetrain}</strong></div>
+    <div class="modal-spec-box"><span>Câmbio</span><strong>${ver.transmission}</strong></div>
     <div class="modal-spec-box"><span>Porta-malas</span><strong>${car.trunk}</strong></div>
-    <div class="modal-spec-box"><span>ManutenÃ§Ã£o est.</span><strong>${ver.maintenance}</strong></div>
+    <div class="modal-spec-box"><span>Manutenção est.</span><strong>${ver.maintenance}</strong></div>
   `;
 }
 
@@ -1142,12 +1142,12 @@ function openModal(carId) {
       </div>
 
       <div style="margin: 12px 0;">
-        <label for="modalVersionSelect" style="display:block;font-size:0.85rem;margin-bottom:4px;color:#94a3b8;">Ano e VersÃ£o:</label>
+        <label for="modalVersionSelect" style="display:block;font-size:0.85rem;margin-bottom:4px;color:#94a3b8;">Ano e Versão:</label>
         <select id="modalVersionSelect" style="width:100%;padding:8px 10px;border-radius:8px;border:1px solid #334155;background:#0f172a;color:#f8fafc;font-size:0.95rem;">
           ${car.versions
       .map(
         (v, idx) =>
-          `<option value="${idx}" ${idx === vIdx ? "selected" : ""}>${v.year} â€” ${v.name} (${v.price})</option>`
+          `<option value="${idx}" ${idx === vIdx ? "selected" : ""}>${v.year} — ${v.name} (${v.price})</option>`
       )
       .join("")}
         </select>
@@ -1155,7 +1155,7 @@ function openModal(carId) {
 
       <div class="modal-top">
         <div>
-          <div id="modalHeaderMeta" class="car-brand">${car.brand} â€¢ ${car.category} â€¢ ${ver.year}</div>
+          <div id="modalHeaderMeta" class="car-brand">${car.brand} • ${car.category} • ${ver.year}</div>
           <h2 id="modalTitle" class="car-title" style="font-size: 1.5rem;">${car.model} ${ver.name}</h2>
         </div>
         <div id="modalPrice" class="car-price" style="font-size: 1.35rem;">${ver.price}</div>
@@ -1242,11 +1242,14 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && !carModal.classList.contains("hidden")) closeModal();
 });
 
-// --- Comparativo e Abas ---
+// --- Comparativo, Consultor IA e Problemas Crônicos ---
 const tabButtons = document.querySelectorAll(".tab-btn");
 const catalogSection = document.getElementById("catalogSection");
 const catalogControls = document.getElementById("catalogControls");
 const compareSection = document.getElementById("compareSection");
+const aiSection = document.getElementById("aiSection");
+const chronicSection = document.getElementById("chronicSection");
+const chronicGrid = document.getElementById("chronicGrid");
 const compareCarA = document.getElementById("compareCarA");
 const compareCarB = document.getElementById("compareCarB");
 const verdictBox = document.getElementById("verdictBox");
@@ -1261,10 +1264,12 @@ tabButtons.forEach((btn) => {
     btn.classList.add("active");
     btn.setAttribute("aria-selected", "true");
 
-    const isCompare = btn.dataset.tab === "compare";
-    catalogSection.classList.toggle("hidden", isCompare);
-    catalogControls.classList.toggle("hidden", isCompare);
-    compareSection.classList.toggle("hidden", !isCompare);
+    const tab = btn.dataset.tab;
+    catalogSection.classList.toggle("hidden", tab !== "catalog");
+    catalogControls.classList.toggle("hidden", tab !== "catalog");
+    compareSection.classList.toggle("hidden", tab !== "compare");
+    if (aiSection) aiSection.classList.toggle("hidden", tab !== "ai");
+    if (chronicSection) chronicSection.classList.toggle("hidden", tab !== "chronic");
   });
 });
 
@@ -1321,17 +1326,17 @@ function renderCompare() {
 
   let verdictText = "";
   if (compareCarA.value === compareCarB.value) {
-    verdictText = "Selecione dois modelos ou versÃµes diferentes para ver o veredito de custo-benefÃ­cio.";
+    verdictText = "Selecione dois modelos ou versões diferentes para ver o veredito de custo-benefício.";
   } else if (totalA < totalB) {
     const diff = (totalB - totalA).toLocaleString("pt-BR");
-    verdictText = `<strong>${nameA}</strong> vale mais a pena no custo-benefÃ­cio! Considerando compra + 3 anos de manutenÃ§Ã£o, vocÃª economiza cerca de <strong>R$ ${diff}</strong> em relaÃ§Ã£o ao ${nameB}.`;
+    verdictText = `<strong>${nameA}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${nameB}.`;
   } else {
     const diff = (totalA - totalB).toLocaleString("pt-BR");
-    verdictText = `<strong>${nameB}</strong> vale mais a pena no custo-benefÃ­cio! Considerando compra + 3 anos de manutenÃ§Ã£o, vocÃª economiza cerca de <strong>R$ ${diff}</strong> em relaÃ§Ã£o ao ${nameA}.`;
+    verdictText = `<strong>${nameB}</strong> vale mais a pena no custo-benefício! Considerando compra + 3 anos de manutenção, você economiza cerca de <strong>R$ ${diff}</strong> em relação ao ${nameA}.`;
   }
 
   verdictBox.innerHTML = `
-    <h3>Veredito Custo-BenefÃ­cio</h3>
+    <h3>Veredito Custo-Benefício</h3>
     <p>${verdictText}</p>
   `;
 
@@ -1339,19 +1344,19 @@ function renderCompare() {
     <table class="compare-table">
       <thead>
         <tr>
-          <th>EspecificaÃ§Ã£o</th>
+          <th>Especificação</th>
           <th>${nameA}</th>
           <th>${nameB}</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>PreÃ§o estimado</td>
+          <td>Preço estimado</td>
           <td class="${priceWinnerA ? "winner" : ""}">${verA.price}</td>
           <td class="${priceWinnerB ? "winner" : ""}">${verB.price}</td>
         </tr>
         <tr>
-          <td>ManutenÃ§Ã£o anual est.</td>
+          <td>Manutenção anual est.</td>
           <td class="${maintWinnerA ? "winner" : ""}">${verA.maintenance}</td>
           <td class="${maintWinnerB ? "winner" : ""}">${verB.maintenance}</td>
         </tr>
@@ -1361,7 +1366,7 @@ function renderCompare() {
           <td>${verB.engine}</td>
         </tr>
         <tr>
-          <td>PotÃªncia</td>
+          <td>Potência</td>
           <td>${verA.power}</td>
           <td>${verB.power}</td>
         </tr>
@@ -1386,7 +1391,7 @@ function renderCompare() {
           <td class="${wbWinnerB ? "winner" : ""}">${verB.wheelbase}</td>
         </tr>
         <tr>
-          <td>TraÃ§Ã£o</td>
+          <td>Tração</td>
           <td>${verA.drivetrain}</td>
           <td>${verB.drivetrain}</td>
         </tr>
@@ -1398,7 +1403,184 @@ function renderCompare() {
 compareCarA.addEventListener("change", renderCompare);
 compareCarB.addEventListener("change", renderCompare);
 
-// InicializaÃ§Ã£o
+// Inicialização
 renderCars();
 initCompare();
+
+// --- Consultor IA Integrado ---
+const aiRecommendBtn = document.getElementById("aiRecommendBtn");
+const aiResults = document.getElementById("aiResults");
+const aiPromptInput = document.getElementById("aiPromptInput");
+
+function runAIAdvisor() {
+  if (!aiResults) return;
+  const promptText = (aiPromptInput ? aiPromptInput.value : "").toLowerCase();
+  let budget = Number(document.getElementById("aiBudget").value);
+  let enginePref = document.getElementById("aiEngine").value;
+  let purpose = document.getElementById("aiPurpose").value;
+  let catPref = document.getElementById("aiCategory").value;
+
+  const numMatch = promptText.match(/(\d{2,3})[\s.]?(\d{3})?/);
+  if (numMatch) {
+    const val = Number(numMatch[0].replace(/\D/g, ""));
+    if (val >= 50 && val <= 999) budget = val * 1000;
+    else if (val >= 50000) budget = val;
+  }
+  if (promptText.includes("suv")) catPref = "SUV";
+  else if (promptText.includes("sedan")) catPref = "Sedan";
+  else if (promptText.includes("hatch")) catPref = "Hatch";
+  else if (promptText.includes("elétrico") || promptText.includes("eletrico")) catPref = "Elétrico";
+  else if (promptText.includes("esportivo")) catPref = "Esportivo";
+
+  if (promptText.includes("híbrido") || promptText.includes("hibrido")) enginePref = "Híbrido";
+  else if (promptText.includes("turbo")) enginePref = "Turbo";
+  else if (promptText.includes("elétrico") || promptText.includes("eletrico")) enginePref = "Elétrico";
+
+  if (promptText.includes("família") || promptText.includes("familia") || promptText.includes("viagem")) purpose = "familia";
+  else if (promptText.includes("econom") || promptText.includes("barato")) purpose = "economia";
+  else if (promptText.includes("esport") || promptText.includes("potên") || promptText.includes("poten")) purpose = "esporte";
+
+  const scored = cars.map((car) => {
+    const ver = car.versions[0];
+    let score = 0;
+    const reasons = [];
+
+    if (ver.priceValue <= budget) {
+      score += 40;
+      reasons.push("dentro do seu orçamento");
+    }
+    if (catPref === "Qualquer" || car.category === catPref) {
+      score += 30;
+      if (catPref !== "Qualquer") reasons.push(`categoria ${car.category}`);
+    }
+    if (enginePref === "Qualquer" || ver.engine.toLowerCase().includes(enginePref.toLowerCase())) {
+      score += 20;
+      if (enginePref !== "Qualquer") reasons.push(`motorização ${enginePref}`);
+    }
+    if (purpose === "economia" && ver.maintenanceValue <= 3600) {
+      score += 15;
+      reasons.push("baixa manutenção anual");
+    } else if (purpose === "familia" && (car.category === "SUV" || car.category === "Sedan")) {
+      score += 15;
+      reasons.push("bom espaço para família e viagens");
+    } else if (purpose === "esporte" && (car.category === "Esportivo" || parseInt(ver.power, 10) >= 180)) {
+      score += 15;
+      reasons.push("alta potência e desempenho");
+    } else if (purpose === "cidade" && (car.category === "Hatch" || car.category === "Elétrico")) {
+      score += 15;
+      reasons.push("ágil para o trânsito urbano");
+    }
+
+    return { car, ver, score, reasons };
+  });
+
+  scored.sort((a, b) => b.score - a.score);
+  const top3 = scored.slice(0, 3);
+  const best = top3[0];
+
+  aiResults.innerHTML = `
+    <div class="ai-summary">
+      <strong>Recomendação principal:</strong> Para o orçamento de até <strong>R$ ${budget.toLocaleString("pt-BR")}</strong>, o modelo mais indicado é o <strong>${best.car.brand} ${best.car.model}</strong> (${best.ver.price}).
+    </div>
+    ${top3
+      .map(
+        ({ car, ver, score, reasons }) => `
+        <div class="ai-rec-card">
+          <img class="mini-thumb" src="${car.image2d || (typeof thumbnails !== "undefined" ? thumbnails[car.id] : "")}" alt="${car.brand} ${car.model}" />
+          <span class="ai-match-badge">${Math.min(score, 100)}% compatível</span>
+          <h3>${car.brand} ${car.model} (${car.category})</h3>
+          <p style="color:var(--text-muted);font-size:0.88rem;">
+            ${reasons.length > 0 ? "Destaque: " + reasons.join(", ") + "." : "Boa opção geral do catálogo."}
+          </p>
+          <div style="font-weight:700;color:#60a5fa;">${ver.price} • ${ver.engine} (${ver.power})</div>
+          <button class="btn-details" type="button" onclick="openModal(${car.id})">Ver em 3D</button>
+        </div>
+      `
+      )
+      .join("")}
+  `;
+}
+
+if (aiRecommendBtn) aiRecommendBtn.addEventListener("click", runAIAdvisor);
+if (aiPromptInput) {
+  aiPromptInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") runAIAdvisor();
+  });
+}
+
+// --- Problemas Crônicos e Soluções ---
+const chronicData = {
+  Compass: {
+    issue: "Reservatório de expansão do líquido de arrefecimento em plástico pode ressecar e trincar, além de desgaste no trocador de calor do câmbio.",
+    solution: "Substituir o reservatório plástico por um reservatório de metal (alumínio) e instalar kit de reforço / manutenção preventiva no trocador de calor."
+  },
+  Corolla: {
+    issue: "Ruídos leves na suspensão dianteira em pisos irregulares e necessidade de limpeza periódica do filtro de ventilação da bateria híbrida.",
+    solution: "Fazer a limpeza do filtro da bateria a cada 10.000 km e revisar buchas e bieletas da barra estabilizadora."
+  },
+  Dolphin: {
+    issue: "Calibragem sensível dos pneus de perfil baixo e exposição da parte inferior da bateria em lombadas muito altas.",
+    solution: "Instalar protetor de cárter/bateria em aço ou alumínio e manter a calibragem semanal recomendada."
+  },
+  "911": {
+    issue: "Desgaste acelerado de pneus traseiros e freios em uso esportivo intenso, além de sensibilidade em lombadas na dianteira.",
+    solution: "Usar sistema de elevação do eixo dianteiro (Front Axle Lift) e realizar alinhamento de pista após track days."
+  },
+  Nivus: {
+    issue: "Pequenos rangidos internos no acabamento plástico do painel e atualização de software da central VW Play.",
+    solution: "Aplicar fita de feltro antirruído nos pontos de contato do painel e manter a multimídia atualizada na concessionária."
+  },
+  Civic: {
+    issue: "Altura livre do solo baixa para valetas e lombadas brasileiras, podendo raspar o para-choque dianteiro.",
+    solution: "Passar em diagonal em valetas e aplicar protetor de borracha sob o spoiler dianteiro."
+  },
+  EX30: {
+    issue: "Concentração de quase todos os comandos na tela central exige adaptação e atualizações OTA constantes.",
+    solution: "Manter o software do sistema Google Automotive sempre atualizado e configurar atalhos rápidos no volante."
+  },
+  Mustang: {
+    issue: "Alto consumo de combustível em trânsito urbano e aquecimento do diferencial em uso prolongado em pista.",
+    solution: "Usar combustível de alta octanagem (Podium) e trocar o fluido do diferencial com frequência reduzida."
+  },
+  "208": {
+    issue: "Nos motores 1.2 aspirados antigos, a correia dentada banhada a óleo exige atenção rigorosa; nos 1.0 Turbo, cuidar da qualidade do combustível.",
+    solution: "Usar exclusivamente óleo na especificação exata da montadora e antecipar a troca da correia/velas conforme plano preventivo."
+  },
+  "2008": {
+    issue: "Modelos 2020–2023 THP exigem cuidado com bomba de alta pressão e tampa de válvulas; novos 1.0 Turbo focam em manutenção preventiva do sistema de injeção.",
+    solution: "Trocar óleo a cada 7.000–10.000 km, usar combustível aditivado de confiança e revisar o sistema de arrefecimento."
+  }
+};
+
+function renderChronicSection() {
+  if (!chronicGrid) return;
+  chronicGrid.innerHTML = cars
+    .map((car) => {
+      const info = chronicData[car.model] || {
+        issue: "Manutenção preventiva padrão de arrefecimento, suspensão e freios conforme quilometragem.",
+        solution: "Seguir o plano de revisões periódicas com peças originais e fluidos especificados."
+      };
+      const thumb = car.image2d || (typeof thumbnails !== "undefined" ? thumbnails[car.id] : "");
+      return `
+        <article class="chronic-card">
+          <div class="chronic-header">
+            <img class="chronic-thumb" src="${thumb}" alt="${car.brand} ${car.model}" />
+            <div>
+              <div class="car-brand">${car.brand} • ${car.category}</div>
+              <h3 class="car-title">${car.model}</h3>
+            </div>
+          </div>
+          <div class="chronic-issue">
+            <strong>Problema Crônico:</strong> ${info.issue}
+          </div>
+          <div class="chronic-solution">
+            <strong>Como Resolver:</strong> ${info.solution}
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+}
+
+renderChronicSection();
 

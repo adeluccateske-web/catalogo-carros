@@ -25,6 +25,7 @@
         <button class="tab-btn active" data-tab="catalog" role="tab" aria-selected="true">Catálogo</button>
         <button class="tab-btn" data-tab="compare" role="tab" aria-selected="false">Comparar Carros</button>
         <button class="tab-btn" data-tab="ai" role="tab" aria-selected="false">Consultor IA</button>
+        <button class="tab-btn" data-tab="chronic" role="tab" aria-selected="false">Problemas Crônicos</button>
       </nav>
 
       <div id="catalogControls" class="controls">
@@ -94,8 +95,15 @@
     <section id="aiSection" class="ai-section hidden">
       <div class="ai-card">
         <h2>Consultor IA AutoBrasil</h2>
-        <p class="ai-subtitle">Responda 4 perguntas rápidas e nossa IA recomenda os melhores modelos para o seu perfil.
-        </p>
+        <p class="ai-subtitle">Descreva o que procura ou use os filtros abaixo para receber uma recomendação personalizada.</p>
+        <div class="ai-prompt-box">
+          <input
+            type="text"
+            id="aiPromptInput"
+            placeholder="Ex: Quero um SUV econômico para família até R$ 180.000..."
+            aria-label="Descreva o carro ideal"
+          />
+        </div>
         <div class="ai-form">
           <div class="select-group">
             <label for="aiBudget">Quanto você quer gastar?</label>
@@ -140,6 +148,14 @@
         <button id="aiRecommendBtn" class="btn-primary" type="button">Recomendar com IA</button>
       </div>
       <div id="aiResults" class="ai-results"></div>
+    </section>
+
+    <section id="chronicSection" class="chronic-section hidden">
+      <div class="ai-card">
+        <h2>Problemas Crônicos &amp; Soluções</h2>
+        <p class="ai-subtitle">Guia prático dos defeitos mais conhecidos de cada modelo e como prevenir ou resolver de vez.</p>
+      </div>
+      <div id="chronicGrid" class="chronic-grid"></div>
     </section>
   </main>
 
